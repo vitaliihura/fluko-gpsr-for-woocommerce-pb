@@ -1,0 +1,44 @@
+<wpml-config>
+    <custom-fields>
+        <custom-field action="copy">_fluko_gpsr_manufacturer</custom-field>
+        <custom-field action="copy">_fluko_gpsr_responsible_person</custom-field>
+        <custom-field action="copy">_fluko_gpsr_importer</custom-field>
+        <custom-field action="translate">_fluko_gpsr_warnings</custom-field>
+        <custom-field action="copy">_fluko_gpsr_no_warnings</custom-field>
+        <custom-field action="translate">_fluko_gpsr_documents</custom-field>
+        <custom-field action="copy">_fluko_gpsr_pictograms</custom-field>
+        <custom-field action="copy">_fluko_gpsr_excluded</custom-field>
+        <custom-field action="copy">_fluko_gpsr_model</custom-field>
+        <custom-field action="copy">_fluko_gpsr_mpn</custom-field>
+        <custom-field action="ignore">_fluko_gpsr_status</custom-field>
+        <custom-field action="ignore">_fluko_gpsr_gaps</custom-field>
+        <custom-field action="ignore">_fluko_gpsr_reported</custom-field>
+    </custom-fields>
+    <custom-term-fields>
+        <custom-term-field action="copy">_fluko_gpsr_manufacturer</custom-term-field>
+        <custom-term-field action="copy">_fluko_gpsr_responsible_person</custom-term-field>
+        <custom-term-field action="copy">_fluko_gpsr_importer</custom-term-field>
+        <custom-term-field action="translate">_fluko_gpsr_warnings</custom-term-field>
+        <custom-term-field action="copy">_fluko_gpsr_no_warnings</custom-term-field>
+        <custom-term-field action="copy">_fluko_gpsr_pictograms</custom-term-field>
+        <custom-term-field action="copy">_fluko_gpsr_excluded</custom-term-field>
+    </custom-term-fields>
+    <custom-types>
+        <custom-type translate="0">fluko_gpsr_party</custom-type>
+    </custom-types>
+    <admin-texts>
+        <key name="fluko_gpsr_defaults">
+            <key name="warnings"/>
+        </key>
+        <key name="fluko_gpsr_rules">
+            <key name="rules">
+                <key name="*">
+                    <key name="name"/>
+                    <key name="values">
+                        <key name="warnings"/>
+                    </key>
+                </key>
+            </key>
+        </key>
+    </admin-texts>
+</wpml-config>

@@ -1,0 +1,148 @@
+// Seller forms inside marketplace dashboards. The dashboard theme styles
+// inputs and buttons; only the layout of the safety fields is set here.
+
+@use "styles/pictograms";
+
+.fluko-gpsr-seller {
+    --fluko-gpsr-accent: currentcolor;
+
+    display: grid;
+    gap: 16px;
+    margin: 0 0 24px;
+}
+
+.fluko-gpsr-seller__field {
+    display: grid;
+    gap: 4px;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+
+    > label,
+    > legend {
+        padding: 0;
+        font-weight: 600;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="url"],
+    input[type="tel"],
+    select,
+    textarea {
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 640px;
+    }
+}
+
+// Some dashboards give selects a tall line that pushes the text out.
+.fluko-gpsr-seller .fluko-gpsr-seller__field select {
+    height: auto;
+    line-height: 1.4;
+}
+
+.fluko-gpsr-seller__hint {
+    margin: 0;
+    opacity: 0.75;
+    font-size: 0.875em;
+}
+
+.fluko-gpsr-seller__status {
+    margin: 0;
+    padding: 8px 12px;
+    border-left: 4px solid #a7aaad;
+    background: rgb(0 0 0 / 4%);
+
+    ul {
+        margin: 4px 0 0 1.2em;
+    }
+}
+
+.fluko-gpsr-seller__status--ok {
+    border-left-color: #00a32a;
+}
+
+.fluko-gpsr-seller__status--warning {
+    border-left-color: #dba617;
+}
+
+.fluko-gpsr-seller__row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    max-width: 640px;
+}
+
+.fluko-gpsr-seller__table {
+    width: 100%;
+    border-collapse: collapse;
+
+    th,
+    td {
+        padding: 8px;
+        border-bottom: 1px solid rgb(0 0 0 / 10%);
+        text-align: start;
+        vertical-align: top;
+    }
+}
+
+.fluko-gpsr-seller__section {
+    display: flow-root;
+    margin: 0 0 32px;
+}
+
+// Dashboards float their headings next to the content; these stand alone.
+.fluko-gpsr-seller-page h2.fluko-gpsr-seller__title {
+    display: block;
+    float: none;
+    width: auto;
+    margin: 0 0 12px;
+    font-style: normal;
+}
+
+// The checkbox keeps the corner of the tile inside its own box.
+.fluko-gpsr-pictograms__box {
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    line-height: 0;
+}
+
+.fluko-gpsr-pictograms
+    .fluko-gpsr-pictograms__box
+    .fluko-gpsr-pictograms__input {
+    position: static;
+}
+
+.rtl .fluko-gpsr-pictograms__box {
+    right: 6px;
+    left: auto;
+}
+
+.fluko-gpsr-seller .fluko-gpsr-pictograms label.fluko-gpsr-pictograms__item {
+    padding-top: 26px;
+    font-weight: 400;
+}
+
+.fluko-gpsr-documents__list {
+    margin: 0 0 8px;
+    padding: 0;
+    list-style: none;
+
+    li {
+        display: flex;
+        gap: 8px;
+        align-items: baseline;
+    }
+}
+
+.fluko-gpsr-documents__remove {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #b32d2e;
+    text-decoration: underline;
+    cursor: pointer;
+}

@@ -1,0 +1,128 @@
+// Product screen and product list. These are core screens, so the fields
+// keep the look of WooCommerce: only layout and the status colours are set
+// here, on the admin colour scheme variables where core has them.
+
+@use "styles/pictograms";
+
+// WooCommerce names the tab item after the tab key, so the class is not BEM.
+/* stylelint-disable-next-line selector-class-pattern */
+#woocommerce-product-data ul.wc-tabs li.fluko_gpsr_options a::before {
+    content: "\f332";
+    font-family: dashicons, sans-serif;
+}
+
+.fluko-gpsr-status {
+    margin: 9px 12px;
+    padding: 8px 12px;
+    border-left: 4px solid #dcdcde;
+    background: #f6f7f7;
+
+    p {
+        margin: 4px 0;
+        padding: 0;
+    }
+}
+
+.fluko-gpsr-status--ok {
+    border-left-color: #00a32a;
+}
+
+.fluko-gpsr-status--warning {
+    border-left-color: #dba617;
+}
+
+.fluko-gpsr-status__gaps {
+    margin: 4px 0 4px 18px;
+    list-style: disc;
+}
+
+.fluko-gpsr-status__note {
+    color: #50575e;
+}
+
+.fluko-gpsr-documents__list {
+    margin: 0 0 8px;
+
+    li {
+        display: flex;
+        gap: 8px;
+        align-items: baseline;
+        margin: 0 0 4px;
+    }
+}
+
+#woocommerce-product-data .fluko-gpsr-documents {
+    border: 0;
+
+    .description {
+        display: block;
+        margin: 6px 0 0;
+    }
+}
+
+.fluko-gpsr-variation {
+    clear: both;
+    padding-top: 6px;
+    border-top: 1px solid #eee;
+}
+
+.fluko-gpsr-variation select {
+    // The inherited choice is long; keep it clear of the arrow.
+    padding-right: 28px;
+    text-overflow: ellipsis;
+}
+
+.fluko-gpsr-variation__title {
+    margin-bottom: 0;
+}
+
+// Product list column. Core names the cell after the column key.
+/* stylelint-disable-next-line selector-class-pattern */
+.wp-list-table .column-fluko_gpsr {
+    width: 11em;
+}
+
+.fluko-gpsr-column {
+    display: inline-flex;
+    gap: 4px;
+    align-items: center;
+
+    &::before {
+        flex: none;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: #a7aaad;
+        content: "";
+    }
+}
+
+.fluko-gpsr-column--ok::before {
+    background: #00a32a;
+}
+
+.fluko-gpsr-column--warning::before {
+    background: #dba617;
+}
+
+.fluko-gpsr-column__gaps {
+    display: block;
+    color: #50575e;
+    font-size: 12px;
+}
+
+.fluko-gpsr-bulk-title {
+    padding-top: 12px;
+}
+
+#woocommerce-product-data .fluko-gpsr-pictograms-field {
+    // A fieldset is as wide as its content by default, which would push
+    // the grid under the sidebar instead of wrapping it.
+    min-width: 0;
+    border: 0;
+
+    .description {
+        display: block;
+        margin: 2px 0 0;
+    }
+}

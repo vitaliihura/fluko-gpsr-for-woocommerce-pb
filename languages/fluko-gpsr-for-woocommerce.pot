@@ -1,0 +1,3455 @@
+# Copyright (C) 2026 Vitalii Hura
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Fluko GPSR for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/fluko-gpsr-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-13T19:47:40+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: fluko-gpsr-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: fluko-gpsr-for-woocommerce.php
+msgid "Fluko GPSR for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: fluko-gpsr-for-woocommerce.php
+msgid "https://github.com/vitaliihura/fluko-gpsr-for-woocommerce-pb"
+msgstr ""
+
+#. Description of the plugin
+#: fluko-gpsr-for-woocommerce.php
+msgid "Show EU GPSR product safety information in WooCommerce: manufacturer, EU responsible person, product identifiers and safety warnings."
+msgstr ""
+
+#. Author of the plugin
+#: fluko-gpsr-for-woocommerce.php
+msgid "Vitalii Hura"
+msgstr ""
+
+#. Author URI of the plugin
+#: fluko-gpsr-for-woocommerce.php
+msgid "https://vitaliihura.com"
+msgstr ""
+
+#: src/Admin/AdminAssets.php:33
+msgid "Move this contact to the trash? Products that use it will show the gap until you restore or replace it."
+msgstr ""
+
+#: src/Admin/AdminAssets.php:48
+#: src/Admin/FieldCatalog.php:77
+#: src/Infrastructure/Feeds/FeedValues.php:196
+#: src/Marketplace/SellerForm.php:124
+#: templates/product-safety.php:85
+msgid "Safety documents"
+msgstr ""
+
+#: src/Admin/AdminAssets.php:49
+#: src/Marketplace/SellerForm.php:125
+msgid "Use these files"
+msgstr ""
+
+#: src/Admin/AdminAssets.php:50
+#: src/Admin/DirectoryTab.php:338
+#: src/Admin/ProductPanel.php:479
+#: src/Marketplace/SellerForm.php:126
+#: src/Marketplace/SellerForm.php:241
+msgid "Remove"
+msgstr ""
+
+#: src/Admin/Choices.php:70
+msgid "Default"
+msgstr ""
+
+#. translators: 1: inherited value, 2: where it comes from.
+#. translators: 1: contact name, 2: where it comes from, for example "brand Acme".
+#: src/Admin/Choices.php:74
+#: src/Admin/Choices.php:102
+#: src/Admin/Choices.php:136
+#, php-format
+msgid "Inherited: %1$s, from %2$s"
+msgstr ""
+
+#. translators: %s: repairability class letter, A to E.
+#: src/Admin/Choices.php:117
+#, php-format
+msgid "Class %s"
+msgstr ""
+
+#: src/Admin/Choices.php:126
+#: src/Admin/Choices.php:132
+#: src/Admin/FieldCatalog.php:141
+#: src/Admin/ProductPanel.php:253
+#: src/Admin/ProductPanel.php:367
+msgid "Not set"
+msgstr ""
+
+#. translators: 1: where it comes from, 2: the inherited text.
+#: src/Admin/Choices.php:146
+#, php-format
+msgid "Inherited from %1$s: %2$s"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:91
+#: src/Admin/SettingsPage.php:111
+msgid "Directory"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:92
+msgid "Enter each manufacturer, EU responsible person and importer once, then pick them on products, brands, categories or as store defaults."
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:94
+#: src/Marketplace/SellerPage.php:256
+msgid "Add contact"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:101
+#: src/Admin/DirectoryTab.php:124
+#: src/Admin/DirectoryTab.php:191
+#: src/Admin/DirectoryTab.php:257
+#: src/Admin/ImportTab.php:302
+#: src/Admin/ImportTab.php:312
+#: src/Marketplace/SellerPage.php:224
+#: src/Marketplace/SellerPage.php:293
+#: src/Reports/PrintReport.php:112
+msgid "Role"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:103
+msgid "All roles"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:109
+msgid "Filter"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:111
+#: src/Admin/DirectoryTab.php:179
+msgid "Trash"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:117
+msgid "No contacts yet. Start with the manufacturers of your products."
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:117
+msgid "No contacts with this role."
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:123
+#: src/Admin/DirectoryTab.php:190
+#: src/Admin/DirectoryTab.php:264
+#: src/Admin/RecallsTab.php:606
+#: src/Admin/RulesTab.php:279
+#: src/Marketplace/SellerPage.php:223
+#: src/Marketplace/SellerPage.php:300
+#: src/Reports/PrintReport.php:113
+msgid "Name"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:125
+#: src/Admin/DirectoryTab.php:280
+#: src/Admin/RecallSheet.php:162
+#: src/Admin/RecallsTab.php:609
+#: src/Marketplace/SellerPage.php:310
+msgid "Country"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:126
+#: src/Marketplace/SellerPage.php:225
+msgid "Details"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:134
+msgid "(no name)"
+msgstr ""
+
+#. translators: %s: seller store name.
+#: src/Admin/DirectoryTab.php:141
+#, php-format
+msgid "Seller: %s"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:145
+msgid "Shared with sellers"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:153
+#: src/Admin/Labels.php:67
+#: src/Admin/OverviewTab.php:91
+#: src/Marketplace/SellerPage.php:245
+#: src/Reports/ReportData.php:129
+msgid "Complete"
+msgstr ""
+
+#. translators: %d: number of problems in the record.
+#: src/Admin/DirectoryTab.php:158
+#: src/Marketplace/SellerPage.php:247
+#, php-format
+msgid "%d problem"
+msgid_plural "%d problems"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/DirectoryTab.php:180
+msgid "Restored contacts come back to every product that still points at them."
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:182
+msgid "Back to the directory"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:185
+msgid "The trash is empty."
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:192
+msgid "Actions"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:205
+msgid "Restore"
+msgstr ""
+
+#. translators: %d: number of changed fields.
+#: src/Admin/DirectoryTab.php:244
+#: src/Admin/DirectoryTab.php:304
+#: src/Marketplace/SellerPage.php:277
+msgid "New contact"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:244
+#: src/Marketplace/SellerPage.php:277
+msgid "Edit contact"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:247
+#: src/Marketplace/SellerPage.php:280
+msgid "Products that use this contact are not complete until these are fixed:"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:264
+msgid "Registered company name, trade name or trademark, as on the product or its packaging."
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:265
+#: src/Marketplace/SellerPage.php:301
+msgid "Trademark or trade name (optional)"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:270
+#: src/Reports/PrintReport.php:114
+msgid "Postal address"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:272
+#: src/Marketplace/SellerPage.php:302
+msgid "Street and number"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:273
+#: src/Marketplace/SellerPage.php:303
+msgid "Address line 2 (optional)"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:275
+#: src/Marketplace/SellerPage.php:305
+msgid "Postcode"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:276
+#: src/Marketplace/SellerPage.php:306
+msgid "City"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:278
+#: src/Marketplace/SellerPage.php:308
+msgid "Region (optional)"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:282
+#: src/Marketplace/SellerPage.php:312
+msgid "Choose a country"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:292
+#: src/Reports/PrintReport.php:115
+msgid "Electronic address"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:293
+#: src/Marketplace/SellerPage.php:318
+msgid "An email address or a contact form is required. A phone number alone is not enough."
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:295
+#: src/Admin/RecallsTab.php:607
+#: src/Kernel/Admin/Diagnostics.php:213
+#: src/Marketplace/SellerPage.php:319
+msgid "Email"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:296
+#: src/Marketplace/SellerPage.php:320
+msgid "Contact form address"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:296
+msgid "A page with a form, for example https://example.com/contact."
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:297
+#: src/Marketplace/SellerPage.php:321
+msgid "Phone (optional)"
+msgstr ""
+
+#. translators: %d: number of changed fields.
+#: src/Admin/DirectoryTab.php:303
+#: src/Admin/DirectoryTab.php:304
+#: src/Admin/RulesTab.php:351
+#: src/Admin/RulesTab.php:352
+#: src/Admin/SettingsTab.php:260
+#: src/Admin/SettingsTab.php:261
+msgid "All changes saved"
+msgstr ""
+
+#. translators: %d: number of changed fields.
+#: src/Admin/DirectoryTab.php:304
+#: src/Admin/RulesTab.php:352
+#: src/Admin/SettingsTab.php:261
+#, php-format
+msgid "Unsaved changes: %d"
+msgstr ""
+
+#. translators: %d: number of changed fields.
+#: src/Admin/DirectoryTab.php:305
+#: src/Marketplace/SellerPage.php:322
+msgid "Save contact"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:311
+msgid "Who is who"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:313
+msgid "Makes the product or sells it under its own name or trademark. A shop selling under its own brand is the manufacturer."
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:314
+msgid "Needed when the manufacturer is outside the EU: an authorised representative or a fulfilment service provider established in the EU."
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:315
+msgid "Brings the product into the EU from outside. A shop that imports goods itself is the importer, and the importer covers the responsible person."
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:321
+msgid "Marketplace"
+msgstr ""
+
+#. translators: %s: seller store name.
+#: src/Admin/DirectoryTab.php:326
+#, php-format
+msgid "Created by the seller %s. The seller can edit it."
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:332
+msgid "Sellers can pick this contact for their products"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:339
+msgid "The contact goes to the trash of the directory and can be restored from there."
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:341
+#: src/Marketplace/SellerPage.php:329
+msgid "Move to trash"
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:361
+#: src/Admin/DirectoryTab.php:422
+#: src/Admin/DirectoryTab.php:437
+#: src/Admin/ImportTab.php:558
+#: src/Admin/OverviewTab.php:325
+#: src/Admin/RecallsTab.php:458
+#: src/Admin/RecallsTab.php:574
+#: src/Admin/RulesTab.php:496
+#: src/Admin/RulesTab.php:558
+#: src/Admin/RulesTab.php:574
+#: src/Admin/SettingsTab.php:272
+#: src/Kernel/Admin/Diagnostics.php:483
+#: src/Kernel/Health/ErrorNotice.php:106
+#: src/Reports/ReportEndpoint.php:45
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:376
+#: src/Marketplace/SellerPage.php:351
+msgid "The contact could not be saved. Choose a role and try again."
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:384
+#: src/Marketplace/SellerPage.php:364
+msgid "Contact saved."
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:385
+#: src/Marketplace/SellerPage.php:365
+msgid "Contact saved, but some details are still missing."
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:427
+#: src/Marketplace/SellerPage.php:91
+msgid "Contact moved to the trash."
+msgstr ""
+
+#: src/Admin/DirectoryTab.php:442
+msgid "Contact restored."
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:71
+#: src/Admin/Labels.php:42
+#: src/Admin/RecallSheet.php:92
+#: src/Frontend/SafetySheet.php:209
+#: src/Infrastructure/Feeds/FeedValues.php:193
+#: src/Reports/CsvReport.php:50
+msgid "Type or model"
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:72
+#: src/Frontend/SafetySheet.php:217
+#: src/Reports/CsvReport.php:52
+msgid "MPN"
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:73
+msgid "Batch in stock"
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:74
+#: src/Admin/ImportTab.php:233
+#: src/Admin/RulesTab.php:312
+#: src/Admin/SettingsTab.php:83
+#: src/Admin/TermFields.php:148
+#: src/Infrastructure/Feeds/FeedValues.php:195
+#: src/Reports/CsvReport.php:71
+#: templates/product-safety.php:69
+#: assets/dist/block.js:1
+#: assets/src/block.js:19
+msgid "Warnings and safety information"
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:75
+#: src/Admin/RulesTab.php:141
+#: src/Admin/RulesTab.php:315
+#: src/Admin/TermFields.php:150
+msgid "Warnings needed"
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:76
+#: src/Admin/RulesTab.php:317
+#: src/Admin/TermFields.php:149
+#: src/Infrastructure/Feeds/FeedValues.php:194
+#: src/Reports/CsvReport.php:73
+msgid "Hazard pictograms"
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:78
+msgid "Durability guarantee"
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:79
+#: src/Admin/RulesTab.php:158
+#: src/Admin/RulesTab.php:336
+#: src/Admin/TermFields.php:153
+#: src/Frontend/GuaranteeNotes.php:147
+#: templates/product-safety.php:109
+msgid "Software updates"
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:80
+#: templates/product-safety.php:115
+msgid "Repairability class"
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:81
+#: src/Admin/RulesTab.php:162
+#: src/Admin/RulesTab.php:342
+#: src/Admin/TermFields.php:154
+msgid "Spare parts and repair"
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:82
+#: src/Admin/RulesTab.php:345
+#: src/Admin/TermFields.php:155
+msgid "Battery"
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:83
+#: src/Admin/RulesTab.php:322
+#: src/Admin/TermFields.php:151
+msgid "GPSR applies"
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:90
+msgid "Name and addresses come from the directory."
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:91
+msgid "Needed when the manufacturer is outside the EU. An importer covers it."
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:92
+msgid "The company that brings the product into the EU."
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:93
+msgid "The type, model name or number that identifies the product, as printed on it or its packaging."
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:94
+msgid "Manufacturer part number. The GTIN, EAN or ISBN goes into the field on the Inventory tab."
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:95
+msgid "The batch or serial number of the units you ship now. Each order line keeps the batch it was sold with and can be corrected in the order; a recall then reaches the buyers of one batch only."
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:96
+msgid "In the language of the country where the product is sold. Leave empty to use the text of the brand, the category or the store."
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:97
+msgid "Choose \"No warnings needed\" for goods that can be used safely without any warning."
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:98
+msgid "GHS pictograms for chemical products, shown next to the warnings. Leave empty for goods without such hazards."
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:99
+msgid "Instructions, declarations of conformity, safety data sheets. Shown as links under the warnings."
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:100
+msgid "Only when the producer guarantees the whole product for more than two years at no extra cost. Whole or half years, for example 3 or 2.5. The EU durability label then shows next to the product and in the cart."
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:101
+msgid "For goods with software: for how long the producer provides updates, for example \"5 years from purchase\" or \"until 31.12.2031\"."
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:102
+msgid "From the EU energy label of smartphones and tablets. Leave empty for other goods."
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:103
+msgid "When the producer provides it: whether spare parts are available and their estimated price, how to order them, repair instructions and repair limits."
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:104
+msgid "Products with a battery show how to return waste batteries free of charge. The text is set in the plugin settings."
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:105
+msgid "Food, medicines, live plants and animals, antiques and some other goods are outside the regulation (Article 2). Products sold only to businesses can be marked here too."
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:117
+#: src/Admin/FieldCatalog.php:118
+#: src/Admin/ProductPanel.php:172
+#: src/Admin/ProductPanel.php:174
+#: src/Admin/ProductPanel.php:193
+#: src/Admin/ProductPanel.php:195
+#: src/Admin/ProductPanel.php:322
+#: src/Admin/ProductPanel.php:324
+#: src/Admin/TermFields.php:150
+#: src/Admin/TermFields.php:151
+#: src/Reports/CsvReport.php:108
+msgid "Yes"
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:117
+#: src/Admin/ProductPanel.php:172
+#: src/Admin/ProductPanel.php:173
+#: src/Admin/RulesTab.php:141
+#: src/Admin/TermFields.php:150
+msgid "No warnings needed"
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:118
+#: src/Admin/ProductPanel.php:193
+#: src/Admin/ProductPanel.php:194
+#: src/Admin/ProductPanel.php:322
+#: src/Admin/ProductPanel.php:323
+#: src/Admin/TermFields.php:151
+msgid "No, outside GPSR"
+msgstr ""
+
+#: src/Admin/FieldCatalog.php:141
+#: src/Admin/ProductPanel.php:235
+#: src/Admin/ProductPanel.php:359
+msgid "Not shown"
+msgstr ""
+
+#: src/Admin/ImportTab.php:65
+#: src/Admin/ImportTab.php:70
+msgid "GPSR data (Fluko)"
+msgstr ""
+
+#: src/Admin/ImportTab.php:66
+msgid "Manufacturers and responsible persons from a CSV file, or product safety data from Germanized, German Market, WP Desk GPSR or Euverify."
+msgstr ""
+
+#: src/Admin/ImportTab.php:72
+msgid "Open the import page"
+msgstr ""
+
+#: src/Admin/ImportTab.php:110
+msgid "Products in a spreadsheet"
+msgstr ""
+
+#: src/Admin/ImportTab.php:111
+msgid "The product export and import of WooCommerce have GPSR columns: manufacturer, responsible person and importer by name, type or model, warnings, pictograms, documents and the outside GPSR mark. An empty cell means the product takes the value from its brand, category, a rule or the store."
+msgstr ""
+
+#: src/Admin/ImportTab.php:113
+msgid "Export products"
+msgstr ""
+
+#: src/Admin/ImportTab.php:114
+msgid "Import products"
+msgstr ""
+
+#: src/Admin/ImportTab.php:116
+msgid "Import the directory first: contacts in the product file are found by name."
+msgstr ""
+
+#: src/Admin/ImportTab.php:129
+msgid "Move from another plugin"
+msgstr ""
+
+#: src/Admin/ImportTab.php:130
+msgid "Copies manufacturers, responsible persons, warnings and documents. First a check shows what would move, nothing changes until you start. Values products already have here are kept, and the other plugin keeps its data."
+msgstr ""
+
+#. translators: 1: plugin name, 2: number of products.
+#: src/Admin/ImportTab.php:137
+#, php-format
+msgid "Moving data from %1$s in the background: %2$d products so far."
+msgstr ""
+
+#: src/Admin/ImportTab.php:153
+msgid "Check what moves"
+msgstr ""
+
+#. translators: %s: number of products and variations.
+#: src/Admin/ImportTab.php:160
+#, php-format
+msgid "Data found on %s product or variation."
+msgid_plural "Data found on %s products and variations."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/ImportTab.php:161
+msgid "No data found."
+msgstr ""
+
+#: src/Admin/ImportTab.php:182
+msgid "Last move"
+msgstr ""
+
+#. translators: 1: plugin name, 2: date, 3: number of products.
+#: src/Admin/ImportTab.php:187
+#, php-format
+msgid "From %1$s on %2$s: %3$d product filled in."
+msgid_plural "From %1$s on %2$s: %3$d products filled in."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of values.
+#: src/Admin/ImportTab.php:196
+#, php-format
+msgid "%d value was kept because it was already set here."
+msgid_plural "%d values were kept because they were already set here."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of documents.
+#: src/Admin/ImportTab.php:202
+#, php-format
+msgid "%d document link is not in the media library and was left out."
+msgid_plural "%d document links are not in the media library and were left out."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/ImportTab.php:207
+msgid "New contacts in the directory. Check their addresses, especially those split out of one block of text:"
+msgstr ""
+
+#: src/Admin/ImportTab.php:212
+msgctxt "link: open a new contact to check it"
+msgid "Check"
+msgstr ""
+
+#: src/Admin/ImportTab.php:230
+#: src/Admin/Labels.php:28
+#: src/Admin/Labels.php:37
+#: src/Admin/ProductList.php:178
+#: src/Admin/ProductPanel.php:284
+#: src/Admin/RecallSheet.php:93
+#: src/Admin/RulesTab.php:308
+#: src/Admin/SettingsTab.php:79
+#: src/Admin/TermFields.php:145
+#: src/Infrastructure/Feeds/FeedValues.php:190
+#: src/Reports/PrintReport.php:145
+#: assets/dist/block.js:1
+#: assets/src/block.js:16
+msgid "Manufacturer"
+msgstr ""
+
+#: src/Admin/ImportTab.php:231
+#: src/Admin/Labels.php:29
+#: src/Admin/Labels.php:39
+#: src/Admin/RulesTab.php:309
+#: src/Admin/SettingsTab.php:80
+#: src/Admin/TermFields.php:146
+#: src/Infrastructure/Feeds/FeedValues.php:191
+#: assets/dist/block.js:1
+#: assets/src/block.js:17
+msgid "EU responsible person"
+msgstr ""
+
+#: src/Admin/ImportTab.php:232
+#: src/Admin/Labels.php:30
+#: src/Admin/ProductList.php:181
+#: src/Admin/RulesTab.php:310
+#: src/Admin/SettingsTab.php:81
+#: src/Admin/TermFields.php:147
+#: src/Infrastructure/Feeds/FeedValues.php:192
+msgid "Importer"
+msgstr ""
+
+#: src/Admin/ImportTab.php:234
+#: src/Reports/CsvReport.php:74
+msgid "Documents"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: src/Admin/ImportTab.php:241
+#, php-format
+msgid "What moves from %s"
+msgstr ""
+
+#. translators: %s: date and time.
+#: src/Admin/ImportTab.php:247
+#, php-format
+msgid "Checked %s. Nothing has changed yet."
+msgstr ""
+
+#: src/Admin/ImportTab.php:251
+#: src/Admin/RecallsTab.php:233
+msgid "Products and variations"
+msgstr ""
+
+#: src/Admin/ImportTab.php:254
+#: src/Admin/RulesTab.php:83
+msgid "Brands"
+msgstr ""
+
+#: src/Admin/ImportTab.php:258
+#: src/Admin/SettingsTab.php:42
+#: src/Marketplace/SellerPage.php:199
+msgid "Store defaults"
+msgstr ""
+
+#: src/Admin/ImportTab.php:264
+msgid "Kept means the product, brand or store already has its own value here, and it stays."
+msgstr ""
+
+#: src/Admin/ImportTab.php:269
+#: src/Admin/ImportTab.php:282
+msgid "Field"
+msgstr ""
+
+#: src/Admin/ImportTab.php:270
+#: src/Admin/ImportTab.php:283
+msgid "Will be filled"
+msgstr ""
+
+#: src/Admin/ImportTab.php:271
+#: src/Admin/ImportTab.php:284
+msgid "Kept"
+msgstr ""
+
+#: src/Admin/ImportTab.php:295
+#: src/Marketplace/SellerPage.php:217
+msgid "Contacts"
+msgstr ""
+
+#: src/Admin/ImportTab.php:296
+msgid "One directory record per role and name, with the address as it will be saved. Addresses split out of one block of text are a best guess: check them in the directory after the move."
+msgstr ""
+
+#: src/Admin/ImportTab.php:301
+#: src/Admin/ImportTab.php:311
+#: src/Admin/ImportTab.php:420
+#: src/Admin/ImportTab.php:429
+#: templates/recall-notice.php:80
+msgid "Contact"
+msgstr ""
+
+#: src/Admin/ImportTab.php:303
+#: src/Admin/ImportTab.php:313
+msgid "Address"
+msgstr ""
+
+#: src/Admin/ImportTab.php:304
+#: src/Admin/ImportTab.php:314
+msgid "In the directory"
+msgstr ""
+
+#: src/Admin/ImportTab.php:316
+msgid "Already there"
+msgstr ""
+
+#: src/Admin/ImportTab.php:318
+msgid "New, check the address"
+msgstr ""
+
+#: src/Admin/ImportTab.php:320
+#: src/Admin/ImportTab.php:399
+msgid "New"
+msgstr ""
+
+#: src/Admin/ImportTab.php:332
+msgid "Not moved"
+msgstr ""
+
+#. translators: %d: number of documents.
+#: src/Admin/ImportTab.php:339
+#, php-format
+msgid "%d document link outside the media library"
+msgid_plural "%d document links outside the media library"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/ImportTab.php:342
+msgid "Documents are attached from the media library here. Upload these files and add them to the products."
+msgstr ""
+
+#: src/Admin/ImportTab.php:356
+msgid "Move the data"
+msgstr ""
+
+#: src/Admin/ImportTab.php:358
+#: src/Admin/ImportTab.php:457
+msgid "Cancel"
+msgstr ""
+
+#: src/Admin/ImportTab.php:367
+msgid "Directory as CSV"
+msgstr ""
+
+#: src/Admin/ImportTab.php:368
+msgid "Download the directory, edit it in a spreadsheet and upload it again. A row with an ID changes that contact, a row without one changes the contact with the same role and name or adds a new one. Roles: manufacturer, responsible_person, importer. Countries as two-letter codes. Nothing is deleted."
+msgstr ""
+
+#: src/Admin/ImportTab.php:373
+#: src/Admin/OverviewTab.php:167
+msgid "Download CSV"
+msgstr ""
+
+#: src/Admin/ImportTab.php:381
+msgid "CSV file"
+msgstr ""
+
+#: src/Admin/ImportTab.php:385
+msgid "Check the file"
+msgstr ""
+
+#: src/Admin/ImportTab.php:400
+msgid "Changes"
+msgstr ""
+
+#: src/Admin/ImportTab.php:401
+msgid "No changes"
+msgstr ""
+
+#: src/Admin/ImportTab.php:402
+msgid "Skipped"
+msgstr ""
+
+#: src/Admin/ImportTab.php:407
+msgid "Directory file check"
+msgstr ""
+
+#: src/Admin/ImportTab.php:419
+#: src/Admin/ImportTab.php:428
+msgid "Line"
+msgstr ""
+
+#: src/Admin/ImportTab.php:421
+#: src/Admin/ImportTab.php:433
+msgid "Result"
+msgstr ""
+
+#. translators: %d: number of contacts.
+#: src/Admin/ImportTab.php:453
+#, php-format
+msgid "Import %d contact"
+msgid_plural "Import %d contacts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/ImportTab.php:485
+msgid "The data is moving in the background. Products are checked again when it is done."
+msgstr ""
+
+#: src/Admin/ImportTab.php:487
+msgid "A move is already running. Wait until it is done."
+msgstr ""
+
+#: src/Admin/ImportTab.php:522
+msgid "Choose a CSV file of up to 1 MB."
+msgstr ""
+
+#: src/Admin/ImportTab.php:539
+msgid "The check has expired. Upload the file again."
+msgstr ""
+
+#. translators: 1: number of new contacts, 2: number of changed contacts.
+#: src/Admin/ImportTab.php:547
+#, php-format
+msgid "Directory imported: %1$d new, %2$d changed."
+msgstr ""
+
+#: src/Admin/Labels.php:38
+msgid "Manufacturer details incomplete"
+msgstr ""
+
+#: src/Admin/Labels.php:40
+msgid "Responsible person details incomplete"
+msgstr ""
+
+#: src/Admin/Labels.php:41
+msgid "Product image"
+msgstr ""
+
+#: src/Admin/Labels.php:43
+msgid "GTIN, MPN or SKU"
+msgstr ""
+
+#: src/Admin/Labels.php:44
+#: src/Admin/RulesTab.php:137
+#: src/Reports/PrintReport.php:147
+msgid "Warnings"
+msgstr ""
+
+#: src/Admin/Labels.php:51
+msgid "The name is missing."
+msgstr ""
+
+#: src/Admin/Labels.php:52
+msgid "The postal address needs at least a street and a city."
+msgstr ""
+
+#: src/Admin/Labels.php:53
+msgid "The country is missing."
+msgstr ""
+
+#: src/Admin/Labels.php:54
+msgid "A responsible person or importer must be established in the EU, Iceland, Liechtenstein or Norway."
+msgstr ""
+
+#: src/Admin/Labels.php:55
+msgid "The email address is not valid."
+msgstr ""
+
+#: src/Admin/Labels.php:56
+msgid "The contact form address must start with https:// or http://."
+msgstr ""
+
+#: src/Admin/Labels.php:57
+msgid "Add an email address or a contact form. A phone number or a plain website does not count as an electronic address."
+msgstr ""
+
+#: src/Admin/Labels.php:68
+#: src/Admin/OverviewTab.php:93
+#: src/Admin/RulesTab.php:149
+#: src/Reports/ReportData.php:131
+msgid "Outside GPSR"
+msgstr ""
+
+#. translators: %d: number of missing items.
+#: src/Admin/Labels.php:70
+#, php-format
+msgid "%d item missing"
+msgid_plural "%d items missing"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Labels.php:71
+#: src/Admin/OverviewTab.php:94
+#: src/Reports/ReportData.php:132
+msgid "Not checked yet"
+msgstr ""
+
+#. translators: %s: brand name.
+#: src/Admin/Labels.php:92
+#, php-format
+msgid "brand %s"
+msgstr ""
+
+#. translators: %s: category name.
+#: src/Admin/Labels.php:94
+#, php-format
+msgid "category %s"
+msgstr ""
+
+#: src/Admin/Labels.php:95
+msgid "store defaults"
+msgstr ""
+
+#. translators: %s: seller store name.
+#: src/Admin/Labels.php:97
+#, php-format
+msgid "seller %s"
+msgstr ""
+
+#. translators: %s: rule name.
+#: src/Admin/Labels.php:99
+#, php-format
+msgid "rule %s"
+msgstr ""
+
+#: src/Admin/Labels.php:100
+msgid "parent product"
+msgstr ""
+
+#: src/Admin/Labels.php:101
+msgid "variation"
+msgstr ""
+
+#: src/Admin/Labels.php:120
+msgid "No battery"
+msgstr ""
+
+#: src/Admin/Labels.php:121
+msgid "Battery supplied with the product"
+msgstr ""
+
+#: src/Admin/Labels.php:122
+msgid "Battery built into the product"
+msgstr ""
+
+#. translators: %s: number of years, for example "3" or "2.5".
+#: src/Admin/Labels.php:135
+#, php-format
+msgid "%s year"
+msgid_plural "%s years"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/NoticesPanel.php:80
+msgid "WordPress notices"
+msgstr ""
+
+#: src/Admin/NoticesPanel.php:97
+msgid "Messages from WordPress and other plugins. They are kept here so they do not cover the page."
+msgstr ""
+
+#: src/Admin/OverviewTab.php:58
+msgid "Start with the directory: add the manufacturers of your products, then pick them as store defaults, on brands, categories or in rules."
+msgstr ""
+
+#: src/Admin/OverviewTab.php:59
+msgid "Open the directory"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:65
+msgid "Catalogue"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:67
+msgid "No products yet."
+msgstr ""
+
+#. translators: 1: complete products, 2: products the regulation applies to.
+#: src/Admin/OverviewTab.php:76
+#, php-format
+msgid "of products have everything Article 19 asks for: %1$d of %2$d"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:92
+msgid "With gaps"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:119
+#: src/Admin/SettingsTab.php:45
+msgid "Checks"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:121
+msgid "Last full check"
+msgstr ""
+
+#. translators: %d: products checked so far.
+#: src/Admin/OverviewTab.php:126
+#, php-format
+msgid "Running, %d products so far"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:131
+msgid "Not yet"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:140
+msgid "Last report"
+msgstr ""
+
+#. translators: %s: date.
+#: src/Admin/OverviewTab.php:145
+#, php-format
+msgid "%s, nothing new"
+msgstr ""
+
+#. translators: 1: date, 2: number of products.
+#: src/Admin/OverviewTab.php:147
+#, php-format
+msgid "%1$s, %2$d product with new gaps"
+msgid_plural "%1$s, %2$d products with new gaps"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/OverviewTab.php:156
+msgid "Check all products now"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:158
+msgid "Schedule and email"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:163
+msgid "Report for authorities"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:164
+msgid "Every offer with its manufacturer, responsible person, identifiers, warnings and check result, for a market surveillance request or your own records. The printable page saves as PDF from the print dialog of the browser."
+msgstr ""
+
+#: src/Admin/OverviewTab.php:166
+msgid "Printable report"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:171
+msgid "Only offers with gaps:"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:172
+msgid "printable"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:188
+msgid "What is missing"
+msgstr ""
+
+#. translators: %s: number of products.
+#: src/Admin/OverviewTab.php:197
+#, php-format
+msgid "%s product"
+msgid_plural "%s products"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/OverviewTab.php:221
+msgid "Gaps by seller"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:222
+msgid "Sellers see their gaps on the Product safety page of their dashboard."
+msgstr ""
+
+#: src/Admin/OverviewTab.php:226
+#: src/Reports/CsvReport.php:76
+msgid "Seller"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:227
+#: src/Admin/SettingsPage.php:151
+#: src/Marketplace/SellerPage.php:162
+msgid "Products with gaps"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:250
+msgid "Products to fix"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:251
+msgid "Recently changed first."
+msgstr ""
+
+#. translators: %s: number of products.
+#: src/Admin/OverviewTab.php:256
+#, php-format
+msgid "All %s"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:263
+#: src/Admin/OverviewTab.php:271
+#: src/Admin/RecallSheet.php:85
+#: src/Admin/RecallSheet.php:89
+#: src/Admin/RecallsTab.php:610
+#: src/Marketplace/SellerPage.php:175
+#: src/Reports/CsvReport.php:46
+#: src/Reports/PrintReport.php:143
+#: templates/recall-notice.php:43
+msgid "Product"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:264
+#: src/Admin/OverviewTab.php:274
+#: src/Marketplace/SellerPage.php:176
+#: src/Reports/CsvReport.php:49
+msgid "Missing"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:286
+msgid "Pick a manufacturer on the product, brand, category, in a rule or as store default."
+msgstr ""
+
+#: src/Admin/OverviewTab.php:287
+msgid "The directory record lacks an address or an electronic address."
+msgstr ""
+
+#: src/Admin/OverviewTab.php:288
+msgid "The manufacturer is outside the EU: add an EU responsible person or an importer."
+msgstr ""
+
+#: src/Admin/OverviewTab.php:289
+msgid "Article 19 asks for a picture of the product."
+msgstr ""
+
+#: src/Admin/OverviewTab.php:290
+msgid "Fill in the type or model, or turn on \"The product name states the type or model\"."
+msgstr ""
+
+#: src/Admin/OverviewTab.php:291
+msgid "Add a GTIN, an MPN or an SKU."
+msgstr ""
+
+#: src/Admin/OverviewTab.php:292
+msgid "Add warnings, or mark that the product needs none."
+msgstr ""
+
+#: src/Admin/OverviewTab.php:302
+#: src/Admin/SettingsTab.php:175
+msgid "Scheduled check"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:305
+#: src/Admin/RulesTab.php:207
+#: src/Admin/SettingsTab.php:181
+#: src/Kernel/Admin/Diagnostics.php:308
+#: src/Kernel/Health/SiteHealth.php:121
+#: src/Kernel/Health/SiteHealth.php:130
+msgid "Off"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:311
+#: src/Admin/SettingsTab.php:180
+msgid "Daily"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:311
+#: src/Admin/SettingsTab.php:179
+msgid "Weekly"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:312
+msgid "Next check"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:313
+msgid "Report goes to"
+msgstr ""
+
+#: src/Admin/OverviewTab.php:331
+msgid "All products are being checked again in the background. The numbers update as the check goes."
+msgstr ""
+
+#: src/Admin/PictogramPicker.php:50
+msgid "Inherited"
+msgstr ""
+
+#: src/Admin/ProductList.php:72
+#: src/Admin/ProductList.php:78
+msgid "GPSR"
+msgstr ""
+
+#: src/Admin/ProductList.php:108
+msgid "All GPSR statuses"
+msgstr ""
+
+#: src/Admin/ProductList.php:109
+msgid "GPSR: something missing"
+msgstr ""
+
+#: src/Admin/ProductList.php:110
+msgid "GPSR: complete"
+msgstr ""
+
+#: src/Admin/ProductList.php:111
+msgid "GPSR: outside the regulation"
+msgstr ""
+
+#: src/Admin/ProductList.php:112
+msgid "GPSR: not checked yet"
+msgstr ""
+
+#. translators: %s: a missing item, for example "Manufacturer".
+#: src/Admin/ProductList.php:117
+#, php-format
+msgid "GPSR missing: %s"
+msgstr ""
+
+#: src/Admin/ProductList.php:120
+msgid "Filter by GPSR status"
+msgstr ""
+
+#: src/Admin/ProductList.php:133
+msgid "Filter by seller"
+msgstr ""
+
+#: src/Admin/ProductList.php:135
+msgid "All sellers"
+msgstr ""
+
+#: src/Admin/ProductList.php:180
+msgid "Responsible person"
+msgstr ""
+
+#: src/Admin/ProductList.php:185
+#: src/Admin/ProductPanel.php:83
+#: src/Admin/ProductPanel.php:279
+#: src/Frontend/SafetyBlock.php:34
+#: src/Infrastructure/Feeds/FeedValues.php:202
+#: src/Marketplace/Dokan.php:65
+#: src/Marketplace/Dokan.php:138
+#: src/Marketplace/Dokan.php:164
+#: src/Marketplace/Dokan.php:249
+#: src/Marketplace/Dokan.php:278
+#: src/Marketplace/Dokan.php:302
+#: src/Marketplace/Wcfm.php:52
+#: src/Marketplace/Wcfm.php:97
+#: src/Marketplace/Wcfm.php:108
+#: src/Marketplace/Wcfm.php:126
+#: src/Marketplace/WcVendors.php:56
+#: src/Marketplace/WcVendors.php:86
+#: src/Marketplace/WcVendors.php:99
+#: src/Marketplace/WcVendors.php:118
+#: assets/dist/block.js:1
+#: assets/src/block.js:51
+msgid "Product safety"
+msgstr ""
+
+#: src/Admin/ProductList.php:195
+msgid "No change"
+msgstr ""
+
+#: src/Admin/ProductList.php:196
+msgid "Remove, use the brand, category or store value"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:123
+msgid "Manage the directory"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:219
+msgid "years"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:337
+msgid "Leave empty to use the text of the product."
+msgstr ""
+
+#: src/Admin/ProductPanel.php:342
+#: src/Admin/RulesTab.php:331
+#: src/Admin/TermFields.php:152
+msgid "Producer durability guarantee, years"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:419
+#: src/Marketplace/SellerForm.php:98
+msgid "GPSR check"
+msgstr ""
+
+#: src/Admin/ProductPanel.php:427
+msgid "Save the product to check it."
+msgstr ""
+
+#: src/Admin/ProductPanel.php:429
+msgid "Fields left empty take the value of the brand, the category or the store defaults. The check helps find missing data and is not legal advice."
+msgstr ""
+
+#. translators: %s: pictograms taken when none is ticked, for example "GHS02 Flammable".
+#: src/Admin/ProductPanel.php:448
+#, php-format
+msgid "With nothing ticked, inherited: %s."
+msgstr ""
+
+#: src/Admin/ProductPanel.php:484
+#: src/Marketplace/SellerForm.php:246
+msgid "Add documents"
+msgstr ""
+
+#. translators: %s: where the text comes from, for example "category Toys".
+#: src/Admin/ProductPanel.php:496
+#: src/Marketplace/SellerForm.php:136
+#, php-format
+msgid "In the language of the country where the product is sold. Leave empty to use the text of %s, shown in grey."
+msgstr ""
+
+#: src/Admin/RecallSheet.php:41
+msgid "Recall data for the Safety Business Gateway"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:43
+msgid "Recall from consumers"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:46
+#: src/Admin/RecallsTab.php:147
+msgid "Sales stopped"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:49
+#: src/Admin/RecallsTab.php:292
+msgid "Ordered by an authority"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:49
+msgid "Taken by the business"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:62
+msgid "Back to the recall"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:63
+#: src/Reports/PrintReport.php:71
+msgid "Print or save as PDF"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:69
+msgid "Business"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:72
+#: src/Reports/PrintReport.php:80
+msgid "Shop address"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:75
+msgid "Contact for the recall"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:77
+msgid "Recall published"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:79
+msgid "Portal"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:90
+#: src/Frontend/SafetySheet.php:221
+#: src/Reports/CsvReport.php:47
+msgid "SKU"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:91
+#: src/Frontend/SafetySheet.php:213
+#: src/Reports/CsvReport.php:51
+msgid "GTIN"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:121
+#: templates/recall-notice.php:44
+msgid "Brand"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:124
+#: src/Admin/RecallsTab.php:244
+#: templates/recall-notice.php:45
+msgid "Batch or serial numbers"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:125
+#: templates/recall-notice.php:45
+msgid "All batches"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:126
+#: templates/recall-notice.php:47
+msgid "Sold"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:132
+msgid "Danger and measures"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:134
+msgid "Danger"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:136
+msgid "Measures"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:138
+#: src/Admin/RecallsTab.php:266
+msgid "Remedies"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:140
+msgid "Buyers notified directly"
+msgstr ""
+
+#. translators: 1: emails sent, 2: affected orders.
+#: src/Admin/RecallSheet.php:145
+#, php-format
+msgid "%1$d of %2$d affected orders"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:155
+msgid "Units sold by country"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:157
+msgid "No orders in the sales period."
+msgstr ""
+
+#: src/Admin/RecallSheet.php:163
+msgid "Units"
+msgstr ""
+
+#: src/Admin/RecallSheet.php:169
+msgid "Unknown"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:96
+msgid "Published"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:97
+msgid "Closed"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:98
+msgid "Draft"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:118
+#: src/Admin/SettingsPage.php:114
+msgid "Recalls"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:119
+msgid "When a product you sold turns out to be dangerous, prepare the recall notice here, publish it on the shop and email every buyer, as Articles 35 and 36 of the Regulation ask. Whether to recall stays your decision with the producer; report the recall in the Safety Business Gateway yourself."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:121
+msgid "Prepare a recall"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:126
+msgid "No recalls. Hopefully it stays that way."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:132
+#: src/Admin/RecallsTab.php:141
+msgid "Recall"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:133
+#: src/Admin/RecallsTab.php:144
+#: src/Admin/RecallsTab.php:364
+#: src/Kernel/Admin/Diagnostics.php:110
+#: src/Reports/CsvReport.php:48
+msgid "Status"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:134
+#: src/Admin/RecallsTab.php:150
+#: src/Reports/PrintReport.php:85
+msgid "Products"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:135
+#: src/Admin/RecallsTab.php:151
+msgid "Buyers notified"
+msgstr ""
+
+#. translators: %d: number of emails that failed.
+#: src/Admin/RecallsTab.php:157
+#, php-format
+msgid "%d failed"
+msgstr ""
+
+#. translators: %s: shortcode.
+#: src/Admin/RecallsTab.php:169
+#, php-format
+msgid "List published recalls on a page of the shop with the shortcode %s."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:213
+#: src/Frontend/RecallNotice.php:66
+msgid "Repair"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:214
+#: src/Frontend/RecallNotice.php:67
+msgid "Replacement"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:215
+msgid "Refund of at least the price paid"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:228
+msgid "What is recalled"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:230
+msgid "Product name in the notice"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:230
+msgid "As buyers know it, for example \"Wooden train BB-60\"."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:231
+msgid "Company that recalls"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:235
+msgid "Search for a product"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:242
+msgid "A product covers all of its variations; pick single variations when only they are affected."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:244
+msgid "Separated by commas. Leave empty when every batch is affected. Order lines without a recorded batch count as affected."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:245
+msgid "Where buyers find the number"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:245
+msgid "For example \"On the label under the battery cover\"."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:247
+msgid "Sold from"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:248
+msgid "Sold until"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:254
+msgid "Danger and what to do"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:255
+msgid "Describe the danger plainly. The Regulation forbids words that play it down, such as \"voluntary\", \"precautionary\", \"in rare situations\" or a remark that no accidents were reported."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:257
+msgid "Why is the product dangerous?"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:257
+msgid "For example \"The wheels can come off and a child can swallow them and choke.\""
+msgstr ""
+
+#: src/Admin/RecallsTab.php:258
+msgid "What buyers should do"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:258
+msgid "The notice always starts with \"Stop using the product immediately.\" Add how to return it or have it collected."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:263
+msgid "Remedies and contact"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:264
+msgid "Offer at least two remedies. One is enough only when the others are impossible or disproportionate; then say why. The remedy must cost the buyer nothing."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:274
+msgid "Why only one remedy"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:274
+msgid "Only when you offer a single remedy. Buyers see this text in the notice."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:275
+msgid "Free contact for buyers"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:275
+msgid "A free phone number, an email address or a web page that handles the recall."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:280
+msgid "On the shop"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:285
+msgid "Stop selling the recalled products"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:286
+msgid "While the recall is published, the products cannot be added to the cart."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:293
+msgid "The notice then says that the recall follows a decision of the market surveillance authority."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:301
+msgid "Preview"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:302
+msgid "As buyers see it in the email. On the shop it takes the look of your theme. Save to update the preview."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:316
+msgid "Authorities"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:317
+msgid "Report a dangerous product and its recall to the authorities in the Safety Business Gateway on the Safety Gate portal. The data sheet holds what the form asks for."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:319
+msgid "Safety Gate portal"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:321
+msgid "Data sheet"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:323
+msgid "Back to the recalls"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:328
+#: src/Admin/RulesTab.php:365
+msgid "Delete"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:329
+msgid "Only drafts can be deleted. A published recall stays on record; close it when it is over."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:331
+msgid "Delete this draft? It cannot be restored."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:331
+msgid "Delete draft"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:370
+msgid "Words that play down the risk"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:379
+msgid "Save draft"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:380
+msgid "Publish the recall? The notice appears on the product pages and on the recalls page."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:380
+msgid "Publish"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:382
+#: src/Kernel/Admin/Diagnostics.php:121
+#: src/Kernel/Admin/Diagnostics.php:219
+msgid "Save"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:383
+msgid "Close the recall? The notice leaves the product pages and sales resume."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:383
+msgid "Close recall"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:385
+msgid "Publish again"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:400
+msgid "Buyers"
+msgstr ""
+
+#. translators: %d: number of orders.
+#: src/Admin/RecallsTab.php:404
+#, php-format
+msgid "%d paid order in the sales period contains a recalled product."
+msgid_plural "%d paid orders in the sales period contain a recalled product."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/RecallsTab.php:405
+msgid "Lines without a recorded batch count as affected."
+msgstr ""
+
+#. translators: 1: emails sent, 2: emails failed.
+#: src/Admin/RecallsTab.php:411
+#, php-format
+msgid "Notices sent: %1$d, failed: %2$d."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:414
+msgid "Sending in the background."
+msgstr ""
+
+#. translators: %d: number of buyers.
+#: src/Admin/RecallsTab.php:421
+#, php-format
+msgid "Email the recall notice to %d buyer now?"
+msgid_plural "Email the recall notice to %d buyers now?"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of buyers.
+#: src/Admin/RecallsTab.php:422
+#, php-format
+msgid "Email %d buyer"
+msgid_plural "Email %d buyers"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/RecallsTab.php:426
+msgid "Try the failed ones again"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:429
+msgid "Buyers as CSV"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:442
+msgid "product name"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:443
+msgid "company"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:444
+msgid "products"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:445
+msgid "danger"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:446
+msgid "what buyers should do"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:447
+msgid "a second remedy or the reason for one"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:448
+msgid "contact"
+msgstr ""
+
+#. translators: %s: list of missing parts.
+#: src/Admin/RecallsTab.php:452
+#, php-format
+msgid "Before publishing, fill in: %s."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:472
+#: src/Admin/RecallsTab.php:581
+msgid "This recall no longer exists."
+msgstr ""
+
+#. translators: %s: list of words.
+#: src/Admin/RecallsTab.php:513
+#, php-format
+msgid "Not published: the notice plays down the risk with %s. Rewrite these parts."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:527
+msgid "Recall published. Now email the buyers and report the recall in the Safety Business Gateway."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:528
+msgid "Recall closed. The notice left the product pages."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:529
+msgid "Recall saved."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:543
+msgid "Only a published recall can be emailed."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:546
+msgid "The notices are being sent in the background. Each order gets a note when its email goes out."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:562
+msgid "Draft deleted."
+msgstr ""
+
+#: src/Admin/RecallsTab.php:604
+#: src/Admin/RulesTab.php:198
+#: src/Admin/RulesTab.php:214
+msgid "Order"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:605
+msgid "Date"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:608
+#: src/Reports/PrintReport.php:116
+msgid "Phone"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:611
+#: src/Infrastructure/WooCommerce/OrderBatch.php:54
+msgid "Batch"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:612
+msgid "Quantity"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:613
+msgid "Notice"
+msgstr ""
+
+#: src/Admin/RecallsTab.php:627
+msgid "not recorded"
+msgstr ""
+
+#: src/Admin/RulesTab.php:82
+msgid "Categories"
+msgstr ""
+
+#: src/Admin/RulesTab.php:84
+msgid "Tags"
+msgstr ""
+
+#: src/Admin/RulesTab.php:85
+msgid "Attribute values"
+msgstr ""
+
+#: src/Admin/RulesTab.php:86
+msgid "Shipping classes"
+msgstr ""
+
+#: src/Admin/RulesTab.php:87
+msgid "SKU starts with"
+msgstr ""
+
+#: src/Admin/RulesTab.php:149
+msgid "Within GPSR"
+msgstr ""
+
+#. translators: %s: guarantee length, for example "3 years".
+#: src/Admin/RulesTab.php:154
+#, php-format
+msgid "Durability guarantee: %s"
+msgstr ""
+
+#: src/Admin/RulesTab.php:180
+#: src/Admin/SettingsPage.php:112
+msgid "Rules"
+msgstr ""
+
+#: src/Admin/RulesTab.php:181
+msgid "Give safety data to every product that meets conditions, for example a manufacturer to all products tagged \"battery\" or with an SKU starting with \"ABC-\". New products pick the rules up on their own. Values set on a product or variation always win; a rule wins over brands, categories and store defaults."
+msgstr ""
+
+#: src/Admin/RulesTab.php:183
+msgid "Add rule"
+msgstr ""
+
+#: src/Admin/RulesTab.php:188
+msgid "No rules yet. Brands, categories and store defaults cover most shops; rules help when products of one manufacturer are spread across categories."
+msgstr ""
+
+#: src/Admin/RulesTab.php:191
+msgid "When several rules match a product, the higher one in the list wins for each value it sets."
+msgstr ""
+
+#: src/Admin/RulesTab.php:195
+#: src/Admin/RulesTab.php:204
+msgid "Rule"
+msgstr ""
+
+#: src/Admin/RulesTab.php:196
+#: src/Admin/RulesTab.php:212
+msgid "Conditions"
+msgstr ""
+
+#: src/Admin/RulesTab.php:197
+#: src/Admin/RulesTab.php:213
+msgid "Sets"
+msgstr ""
+
+#: src/Admin/RulesTab.php:209
+msgid "No conditions"
+msgstr ""
+
+#. translators: %s: rule name.
+#: src/Admin/RulesTab.php:233
+#, php-format
+msgid "Move %s up"
+msgstr ""
+
+#. translators: %s: rule name.
+#: src/Admin/RulesTab.php:235
+#, php-format
+msgid "Move %s down"
+msgstr ""
+
+#: src/Admin/RulesTab.php:243
+msgid "Up"
+msgstr ""
+
+#: src/Admin/RulesTab.php:243
+msgid "Down"
+msgstr ""
+
+#: src/Admin/RulesTab.php:252
+msgid "Not set by this rule"
+msgstr ""
+
+#. translators: %d: number of changed fields.
+#: src/Admin/RulesTab.php:276
+#: src/Admin/RulesTab.php:352
+msgid "New rule"
+msgstr ""
+
+#: src/Admin/RulesTab.php:276
+msgid "Edit rule"
+msgstr ""
+
+#: src/Admin/RulesTab.php:282
+msgid "Shown next to inherited values, for example \"Batteries from Acme\"."
+msgstr ""
+
+#: src/Admin/RulesTab.php:287
+msgid "Rule is on"
+msgstr ""
+
+#: src/Admin/RulesTab.php:288
+msgid "Turn off to stop the rule without losing it."
+msgstr ""
+
+#: src/Admin/RulesTab.php:295
+msgid "Products it applies to"
+msgstr ""
+
+#: src/Admin/RulesTab.php:296
+msgid "A product must meet every condition you fill in, and any one of the values ticked within a condition. Subcategories count as their parent category. Variations follow their product."
+msgstr ""
+
+#: src/Admin/RulesTab.php:305
+msgid "What it sets"
+msgstr ""
+
+#: src/Admin/RulesTab.php:306
+msgid "Leave a value empty to keep what the product inherits from elsewhere."
+msgstr ""
+
+#: src/Admin/RulesTab.php:315
+msgid "No, these products need no warnings"
+msgstr ""
+
+#: src/Admin/RulesTab.php:315
+msgid "Yes, warnings are needed"
+msgstr ""
+
+#: src/Admin/RulesTab.php:322
+msgid "No, outside GPSR (food, medicines, second-hand antiques)"
+msgstr ""
+
+#: src/Admin/RulesTab.php:322
+msgid "Yes, within GPSR"
+msgstr ""
+
+#: src/Admin/RulesTab.php:327
+msgid "Guarantee, repair and batteries"
+msgstr ""
+
+#: src/Admin/RulesTab.php:333
+msgid "More than two years, whole or half, for example 3 or 2.5."
+msgstr ""
+
+#: src/Admin/RulesTab.php:338
+#: src/Admin/TermFields.php:153
+msgid "For goods with software: for how long the producer provides updates."
+msgstr ""
+
+#. translators: %d: number of changed fields.
+#: src/Admin/RulesTab.php:353
+msgid "Save rule"
+msgstr ""
+
+#: src/Admin/RulesTab.php:359
+msgid "Order of values"
+msgstr ""
+
+#: src/Admin/RulesTab.php:360
+msgid "Each value comes from the first place that sets it: variation, product, rules from the top of the list, brand, category, store defaults."
+msgstr ""
+
+#: src/Admin/RulesTab.php:361
+msgid "Back to the rules"
+msgstr ""
+
+#: src/Admin/RulesTab.php:366
+msgid "Products lose the values of this rule and inherit again from brands, categories and store defaults."
+msgstr ""
+
+#: src/Admin/RulesTab.php:368
+msgid "Delete this rule? Products inherit their values from elsewhere again."
+msgstr ""
+
+#: src/Admin/RulesTab.php:368
+msgid "Delete rule"
+msgstr ""
+
+#: src/Admin/RulesTab.php:396
+msgid "One or more prefixes separated by commas, letter case ignored. The SKU of the product counts, not of its variations."
+msgstr ""
+
+#. translators: %s: condition name, for example Tags.
+#: src/Admin/RulesTab.php:413
+#, php-format
+msgid "Filter %s"
+msgstr ""
+
+#. translators: %s: condition name, for example Tags.
+#: src/Admin/RulesTab.php:414
+msgid "Type to filter"
+msgstr ""
+
+#: src/Admin/RulesTab.php:505
+msgid "This rule no longer exists."
+msgstr ""
+
+#: src/Admin/RulesTab.php:544
+msgid "Rule saved, but it has no conditions yet and applies to no product. Use the store defaults for values every product shares."
+msgstr ""
+
+#: src/Admin/RulesTab.php:546
+msgid "Rule saved. Products are being checked again in the background."
+msgstr ""
+
+#: src/Admin/RulesTab.php:563
+msgid "Rule deleted."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:57
+#: src/Admin/SettingsPage.php:133
+#: src/Admin/TermFields.php:50
+#: src/Admin/TermFields.php:75
+#: src/Infrastructure/WooCommerce/ProductCsv.php:151
+msgid "Product safety (GPSR)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:78
+#: src/Admin/SettingsPage.php:115
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:106
+msgid "You are not allowed to open this page."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:110
+msgid "Overview"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:113
+msgid "Import"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:116
+msgid "Diagnostics"
+msgstr ""
+
+#. translators: %s: plugin version.
+#: src/Admin/SettingsPage.php:130
+#, php-format
+msgid "version %s"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:134
+msgid "Manufacturer, EU responsible person, identifiers and warnings on every product page, as Article 19 of Regulation (EU) 2023/988 asks."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:137
+#: src/Kernel/Health/SiteHealth.php:129
+msgid "Safe mode"
+msgstr ""
+
+#. translators: %d: number of directory contacts.
+#: src/Admin/SettingsPage.php:142
+#, php-format
+msgid "%d contact"
+msgid_plural "%d contacts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/SettingsPage.php:146
+msgid "Checking products in the background"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:155
+msgid "GPSR sections"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:43
+#: src/Reports/CsvReport.php:75
+msgid "Product page"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:44
+msgid "Guarantee and batteries"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:46
+msgid "Product feeds"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:47
+msgid "Plugin"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:68
+msgid "Settings sections"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:77
+msgid "Used by every product that has no value of its own, on its brand or on its category. Handy when one company makes or imports everything you sell."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:79
+msgid "A shop selling under its own brand is the manufacturer itself."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:80
+msgid "Needed for products of manufacturers outside the EU."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:81
+msgid "A shop that brings goods into the EU itself is the importer."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:85
+msgid "In the language of your customers. Products, brands and categories can replace it with their own text."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:90
+msgid "Products need no warnings by default"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:91
+msgid "For goods that can be used safely without any warning. The check then accepts products without a warning text."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:99
+msgid "Where and how the product page shows the safety information. Block themes get the Product safety block, classic themes the same markup through WooCommerce hooks; the [fluko_gpsr] shortcode works everywhere."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:102
+msgid "Placement"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:106
+msgid "Open block under the product summary"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:107
+msgid "In the summary, after the add to cart button"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:108
+msgid "Product tab"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:109
+msgid "Nowhere, I place the block or the shortcode myself"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:116
+msgid "Article 19 asks for the information to be clear and visible. A tab or an accordion hides it until a click, and some authorities read that as not visible enough."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:119
+msgid "Look"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:123
+msgid "Theme"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:124
+msgid "Fluko"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:125
+msgid "No CSS"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:132
+msgid "Theme keeps the fonts and colours of your theme. Fluko adds a light card. No CSS leaves all styling to the theme."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:137
+msgid "Keep it out of search snippets"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:138
+msgid "Adds data-nosnippet, so Google does not quote addresses and warnings in search results instead of the product description."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:146
+msgid "The durability guarantee, software updates, repair and battery of each product are set on the product, its brand, its category or in rules."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:151
+msgid "Link to the legal guarantee rights"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:152
+msgid "Adds a link to the EU page on the two year legal guarantee to the product safety block, before the order button and to order emails. Turn off when another plugin or the theme already shows the EU guarantee notice."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:156
+msgid "Returning waste batteries"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:158
+msgid "Shown with products that have a battery and in their order emails: how customers return waste batteries free of charge. Leave empty for the text shown in the field."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:165
+msgid "How the plugin decides that a product has everything Article 19 asks for."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:170
+msgid "The product name states the type or model"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:171
+msgid "Turn on if names already say what the product is, for example \"Wooden train set WT-12\". Then a separate model field is not required."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:188
+msgid "Checks the whole catalogue again in the background and emails a list of products that got new gaps since the last check. No email when nothing new is missing."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:191
+msgid "Send the report to"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:194
+msgid "One or more email addresses separated by commas. Empty means the site admin email."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:201
+msgid "Feeds get the same data the product page shows, with the values a product takes from its brand, category, a rule or the store."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:207
+msgid "Active"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:209
+msgid "Not active"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:218
+msgid "Send safety data to Google for WooCommerce"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:219
+msgid "Manufacturer, responsible person, importer, type or model, pictograms and warnings go to Merchant Center as product details, PDF documents as document links. When a rule, brand, category or directory entry changes, the affected products are sent again."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:225
+msgid "Use the type or model as MPN"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:226
+msgid "For Google products without an MPN. Turn on only when your models are the manufacturer part numbers."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:229
+msgid "In CTX Feed, Product Feed PRO and RexFeed choose the Fluko GPSR sources in the field mapping of a feed."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:233
+msgid "Store the values in product meta"
+msgstr ""
+
+#. translators: %s: example meta key.
+#: src/Admin/SettingsTab.php:238
+#, php-format
+msgid "For other feed plugins that read custom fields, for example %s. The values are updated each time a product is checked again."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:253
+msgid "Delete all plugin data, including the directory and product safety data, when the plugin is deleted"
+msgstr ""
+
+#. translators: %d: number of changed fields.
+#: src/Admin/SettingsTab.php:262
+msgid "Save changes"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:292
+msgid "Settings saved."
+msgstr ""
+
+#: src/Admin/TermFields.php:135
+msgid "Use the category or store value"
+msgstr ""
+
+#: src/Admin/TermFields.php:136
+msgid "Use the parent or store value"
+msgstr ""
+
+#: src/Admin/TermFields.php:146
+msgid "Needed when the manufacturer is outside the EU."
+msgstr ""
+
+#: src/Admin/TermFields.php:148
+msgid "Shown on every product of this group that has no text of its own."
+msgstr ""
+
+#: src/Admin/TermFields.php:149
+msgid "GHS pictograms for chemical products of this group, shown next to the warnings."
+msgstr ""
+
+#: src/Admin/TermFields.php:151
+msgid "For groups the regulation does not cover, such as food or medicines."
+msgstr ""
+
+#: src/Admin/TermFields.php:152
+msgid "Only when the producer guarantees its products for more than two years at no extra cost. Whole or half years, for example 3 or 2.5."
+msgstr ""
+
+#: src/Admin/TermFields.php:154
+msgid "Spare parts and their estimated price, how to order them, repair instructions and limits."
+msgstr ""
+
+#: src/Admin/TermFields.php:197
+msgid "Products of this brand use these values unless they set their own. A brand set here wins over the category."
+msgstr ""
+
+#: src/Admin/TermFields.php:198
+msgid "Products in this category and its subcategories use these values unless the product or its brand sets its own."
+msgstr ""
+
+#: src/Api/ProductData.php:98
+msgid "Whether the product is outside the GPSR."
+msgstr ""
+
+#: src/Api/ProductData.php:99
+msgid "Manufacturer, EU responsible person and importer with their postal and electronic addresses."
+msgstr ""
+
+#: src/Api/ProductData.php:100
+msgid "Type or model, GTIN, MPN, or the SKU when there is no other number."
+msgstr ""
+
+#: src/Api/ProductData.php:101
+msgid "Warnings and safety information, HTML."
+msgstr ""
+
+#: src/Api/ProductData.php:102
+msgid "Whether the product needs no warnings."
+msgstr ""
+
+#: src/Api/ProductData.php:103
+msgid "GHS hazard pictograms with code, name and image URL."
+msgstr ""
+
+#: src/Api/ProductData.php:104
+msgid "Safety documents with title and URL."
+msgstr ""
+
+#: src/Api/ProductData.php:105
+msgid "Producer durability guarantee in years, software updates, repairability class, spare parts and repair, battery, and the link to the legal guarantee notice."
+msgstr ""
+
+#: src/Api/StatusController.php:54
+msgid "The status could not be read."
+msgstr ""
+
+#: src/Frontend/Guarantee.php:54
+msgid "Waste batteries do not belong in household waste. You can return them free of charge to a collection point or to us."
+msgstr ""
+
+#: src/Frontend/GuaranteeNotes.php:98
+#: src/Frontend/GuaranteeNotes.php:129
+#: src/Frontend/GuaranteeNotes.php:140
+#: templates/product-safety.php:132
+msgid "Your legal guarantee rights in the EU"
+msgstr ""
+
+#: src/Frontend/GuaranteeNotes.php:148
+#: templates/product-safety.php:101
+msgid "Producer guarantee of durability"
+msgstr ""
+
+#: src/Frontend/Pictograms.php:28
+msgid "Explosive"
+msgstr ""
+
+#: src/Frontend/Pictograms.php:29
+msgid "Flammable"
+msgstr ""
+
+#: src/Frontend/Pictograms.php:30
+msgid "Oxidising"
+msgstr ""
+
+#: src/Frontend/Pictograms.php:31
+msgid "Gas under pressure"
+msgstr ""
+
+#: src/Frontend/Pictograms.php:32
+msgid "Corrosive"
+msgstr ""
+
+#: src/Frontend/Pictograms.php:33
+msgid "Acute toxicity"
+msgstr ""
+
+#: src/Frontend/Pictograms.php:34
+msgid "Harmful or irritant"
+msgstr ""
+
+#: src/Frontend/Pictograms.php:35
+msgid "Serious health hazard"
+msgstr ""
+
+#: src/Frontend/Pictograms.php:36
+msgid "Hazardous to the environment"
+msgstr ""
+
+#: src/Frontend/RecallNotice.php:68
+msgid "Refund of at least the price you paid"
+msgstr ""
+
+#: src/Frontend/RecallNotice.php:80
+#: src/Infrastructure/Recalls/RecallMailer.php:158
+msgid "Product safety recall"
+msgstr ""
+
+#. translators: 1: company name, 2: product name.
+#: src/Frontend/RecallNotice.php:82
+#, php-format
+msgid "%1$s recalls %2$s"
+msgstr ""
+
+#: src/Frontend/RecallNotice.php:91
+msgid "Stop using the product immediately."
+msgstr ""
+
+#: src/Frontend/RecallNotice.php:95
+msgid "The remedy costs you nothing, shipping included. Bulky products are collected from you."
+msgstr ""
+
+#: src/Frontend/RecallNotice.php:99
+msgid "Spread the news: tell your friends and family about this recall."
+msgstr ""
+
+#. translators: 1: first day, 2: last day, 3: company, 4: shop address.
+#: src/Frontend/RecallNotice.php:115
+#, php-format
+msgid "Sold from %1$s to %2$s by %3$s at %4$s."
+msgstr ""
+
+#. translators: 1: first day, 2: company, 3: shop address.
+#: src/Frontend/RecallNotice.php:117
+#, php-format
+msgid "Sold since %1$s by %2$s at %3$s."
+msgstr ""
+
+#. translators: 1: last day, 2: company, 3: shop address.
+#: src/Frontend/RecallNotice.php:119
+#, php-format
+msgid "Sold until %1$s by %2$s at %3$s."
+msgstr ""
+
+#. translators: 1: company, 2: shop address.
+#: src/Frontend/RecallNotice.php:121
+#, php-format
+msgid "Sold by %1$s at %2$s."
+msgstr ""
+
+#: src/Frontend/RecallStorefront.php:58
+msgid "There are no product recalls at the moment."
+msgstr ""
+
+#: src/Infrastructure/Directory/DirectoryCsv.php:125
+msgid "The role must be manufacturer, responsible_person or importer."
+msgstr ""
+
+#: src/Infrastructure/Directory/DirectoryCsv.php:131
+msgid "The name is empty."
+msgstr ""
+
+#: src/Infrastructure/Directory/DirectoryCsv.php:143
+msgid "There is no contact with this ID and role. Clear the ID to add the row as a new contact."
+msgstr ""
+
+#: src/Infrastructure/Directory/PartyPostType.php:35
+msgid "Product safety contacts"
+msgstr ""
+
+#: src/Infrastructure/Directory/PartyPostType.php:36
+msgid "Product safety contact"
+msgstr ""
+
+#. translators: %s: product page URL.
+#: src/Infrastructure/Feeds/FeedValues.php:237
+#, php-format
+msgid "Full text: %s"
+msgstr ""
+
+#. translators: 1: recall title, 2: email address.
+#: src/Infrastructure/Recalls/RecallMailer.php:115
+#, php-format
+msgid "Product safety recall notice \"%1$s\" sent to %2$s."
+msgstr ""
+
+#. translators: 1: recall title, 2: email address.
+#: src/Infrastructure/Recalls/RecallMailer.php:117
+#, php-format
+msgid "Product safety recall notice \"%1$s\" could not be sent to %2$s. Contact the buyer another way."
+msgstr ""
+
+#. translators: 1: product names, 2: order number, 3: order date.
+#: src/Infrastructure/Recalls/RecallMailer.php:150
+#, php-format
+msgid "You bought %1$s from us in order %2$s on %3$s. This product is recalled because it can be dangerous. Please read this notice and follow the steps below."
+msgstr ""
+
+#. translators: %s: recall title.
+#: src/Infrastructure/Recalls/RecallMailer.php:156
+#, php-format
+msgid "Product safety recall: %s"
+msgstr ""
+
+#: src/Infrastructure/WooCommerce/ProductCsv.php:102
+msgid "GPSR: manufacturer"
+msgstr ""
+
+#: src/Infrastructure/WooCommerce/ProductCsv.php:103
+msgid "GPSR: EU responsible person"
+msgstr ""
+
+#: src/Infrastructure/WooCommerce/ProductCsv.php:104
+msgid "GPSR: importer"
+msgstr ""
+
+#: src/Infrastructure/WooCommerce/ProductCsv.php:105
+msgid "GPSR: type or model"
+msgstr ""
+
+#: src/Infrastructure/WooCommerce/ProductCsv.php:106
+msgid "GPSR: warnings"
+msgstr ""
+
+#: src/Infrastructure/WooCommerce/ProductCsv.php:107
+msgid "GPSR: no warnings needed"
+msgstr ""
+
+#: src/Infrastructure/WooCommerce/ProductCsv.php:108
+msgid "GPSR: hazard pictograms"
+msgstr ""
+
+#: src/Infrastructure/WooCommerce/ProductCsv.php:109
+msgid "GPSR: documents"
+msgstr ""
+
+#: src/Infrastructure/WooCommerce/ProductCsv.php:110
+msgid "GPSR: outside GPSR"
+msgstr ""
+
+#: src/Infrastructure/WooCommerce/ProductCsv.php:111
+msgid "GPSR: MPN"
+msgstr ""
+
+#: src/Infrastructure/WooCommerce/ProductCsv.php:112
+msgid "GPSR: durability guarantee years"
+msgstr ""
+
+#: src/Infrastructure/WooCommerce/ProductCsv.php:113
+msgid "GPSR: software updates"
+msgstr ""
+
+#: src/Infrastructure/WooCommerce/ProductCsv.php:114
+msgid "GPSR: repairability class"
+msgstr ""
+
+#: src/Infrastructure/WooCommerce/ProductCsv.php:115
+msgid "GPSR: spare parts and repair"
+msgstr ""
+
+#: src/Infrastructure/WooCommerce/ProductCsv.php:116
+msgid "GPSR: battery (none, included, built_in)"
+msgstr ""
+
+#: src/Infrastructure/WooCommerce/ProductCsv.php:117
+msgid "GPSR: batch in stock"
+msgstr ""
+
+#. translators: 1: contact role, for example "Manufacturer", 2: name from the file.
+#: src/Infrastructure/WooCommerce/ProductCsv.php:281
+#, php-format
+msgid "%1$s \"%2$s\" is not in the GPSR directory. Add it under WooCommerce > Fluko GPSR > Directory or import the directory first."
+msgstr ""
+
+#. translators: 1: contact role, 2: name from the file.
+#: src/Infrastructure/WooCommerce/ProductCsv.php:283
+#, php-format
+msgid "%1$s \"%2$s\" matches more than one contact in the GPSR directory. Use the contact ID instead."
+msgstr ""
+
+#. translators: 1: column header, 2: value from the file.
+#: src/Infrastructure/WooCommerce/ProductCsv.php:304
+#, php-format
+msgid "%1$s: \"%2$s\" is not yes or no."
+msgstr ""
+
+#. translators: %s: value from the file.
+#: src/Infrastructure/WooCommerce/ProductCsv.php:319
+#, php-format
+msgid "Hazard pictograms: \"%s\" is not a GHS code, use GHS01 to GHS09."
+msgstr ""
+
+#. translators: %s: value from the file.
+#: src/Infrastructure/WooCommerce/ProductCsv.php:340
+#, php-format
+msgid "Documents: \"%s\" is not a file in the media library. Upload it first, then use its URL or ID."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:90
+msgid "There is no log for this day."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:115
+msgid "Logging and alerts"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:116
+msgid "Errors and warnings are always logged. Debug logging also records successful steps and switches itself off."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:126
+#: src/Kernel/Admin/Diagnostics.php:228
+msgid "Recent errors"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:131
+msgid "Log"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:146
+#: src/Kernel/Admin/Diagnostics.php:158
+msgid "Safe mode is on"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:146
+msgid "Set in wp-config.php. Storefront features are off until the constant is removed."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:152
+msgid "Safe mode is off"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:152
+msgid "No repeated errors, every feature runs."
+msgstr ""
+
+#. translators: 1: date and time, 2: where the errors happened
+#: src/Kernel/Admin/Diagnostics.php:163
+#, php-format
+msgid "Since %1$s after repeated errors in %2$s. Storefront features are off."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:172
+msgid "Turn it off"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:182
+#: src/Kernel/Admin/Diagnostics.php:315
+#: src/Kernel/Health/SiteHealth.php:132
+msgid "Debug logging"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:183
+msgid "Errors and warnings are always logged. Debug logging also records successful steps and switches itself off. Keys and card data are never written."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:191
+msgid "Apply"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:202
+msgid "Error digest"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:203
+msgid "One email a day when critical errors happen, nothing on quiet days."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:210
+msgid "Send the digest"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:229
+msgid "Errors and warnings of the plugin itself, the latest first."
+msgstr ""
+
+#. translators: %d: number of entries the list keeps.
+#: src/Kernel/Admin/Diagnostics.php:232
+#, php-format
+msgid "The list keeps the last %d, a repeat raises the count of its entry."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:245
+msgid "Safe mode is on, set in wp-config.php."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:251
+msgid "The plugin runs normally."
+msgstr ""
+
+#. translators: 1: date and time, 2: where the errors happened
+#: src/Kernel/Admin/Diagnostics.php:260
+#, php-format
+msgid "Safe mode is on since %1$s after repeated errors in %2$s. Storefront features are off."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:269
+msgid "Turn safe mode off"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:282
+msgid "Send one email a day when critical errors happen"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:285
+msgid "Send to"
+msgstr ""
+
+#. translators: %s: date and time
+#: src/Kernel/Admin/Diagnostics.php:302
+#: src/Kernel/Health/SiteHealth.php:118
+#, php-format
+msgid "On until %s"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:309
+msgid "On for 1 hour"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:310
+msgid "On for 24 hours"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:311
+msgid "On for 7 days"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:317
+#: src/Kernel/Health/SiteHealth.php:115
+msgid "On, set in wp-config.php"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:337
+msgid "No errors or warnings so far."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:354
+#: src/Kernel/Admin/Diagnostics.php:363
+msgid "Time"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:355
+#: src/Kernel/Admin/Diagnostics.php:364
+msgid "Level"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:356
+#: src/Kernel/Admin/Diagnostics.php:365
+msgid "Message"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:357
+#: src/Kernel/Admin/Diagnostics.php:366
+msgid "Times"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:371
+msgid "Pages of recent errors"
+msgstr ""
+
+#. translators: 1: first entry on the page, 2: last entry on the page, 3: number of entries.
+#: src/Kernel/Admin/Diagnostics.php:375
+#, php-format
+msgid "Entries %1$d to %2$d of %3$d"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:381
+msgid "Newer"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:384
+msgid "Older"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:392
+msgid "Clear the list"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:409
+msgid "The log is kept by WooCommerce."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:411
+msgid "Open WooCommerce logs"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:420
+msgid "The log is empty."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:433
+msgid "Day"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:439
+msgid "Show"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:440
+msgid "Download"
+msgstr ""
+
+#. translators: 1: plugin name, 2: technical error message
+#: src/Kernel/BootFailure.php:30
+#, php-format
+msgid "%1$s could not start and is switched off. The rest of the site keeps working. Error: %2$s"
+msgstr ""
+
+#. translators: 1: site name, 2: plugin name
+#: src/Kernel/Health/ErrorDigest.php:79
+#, php-format
+msgid "[%1$s] %2$s reported critical errors"
+msgstr ""
+
+#. translators: 1: plugin name, 2: number of errors, 3: list of errors, 4: link to the diagnostics screen
+#: src/Kernel/Health/ErrorDigest.php:86
+#, php-format
+msgid ""
+"%1$s logged %2$d critical error in the last day.\n"
+"\n"
+"%3$s\n"
+"\n"
+"Details and the log: %4$s"
+msgid_plural ""
+"%1$s logged %2$d critical errors in the last day.\n"
+"\n"
+"%3$s\n"
+"\n"
+"Details and the log: %4$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name, 2: number of errors, 3: latest error message
+#: src/Kernel/Health/ErrorNotice.php:79
+#, php-format
+msgid "%1$s logged %2$d error in the last 24 hours. Latest: %3$s"
+msgid_plural "%1$s logged %2$d errors in the last 24 hours. Latest: %3$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Kernel/Health/ErrorNotice.php:93
+#: src/Kernel/Health/ErrorNotice.php:126
+#: src/Kernel/Health/SiteHealth.php:98
+msgid "Open diagnostics"
+msgstr ""
+
+#: src/Kernel/Health/ErrorNotice.php:95
+msgid "Dismiss"
+msgstr ""
+
+#. translators: %s: plugin name
+#: src/Kernel/Health/ErrorNotice.php:119
+#, php-format
+msgid "%s is in safe mode after repeated errors. Its storefront features are off, the rest of the site works. Check the diagnostics, fix the cause and turn safe mode off."
+msgstr ""
+
+#: src/Kernel/Health/ErrorNotice.php:137
+msgid "Debug logging is on, set in wp-config.php."
+msgstr ""
+
+#. translators: %s: date and time
+#: src/Kernel/Health/ErrorNotice.php:141
+#, php-format
+msgid "Debug logging is on until %s."
+msgstr ""
+
+#. translators: %s: plugin name
+#: src/Kernel/Health/SiteHealth.php:69
+#, php-format
+msgid "%s reports no errors"
+msgstr ""
+
+#. translators: %s: plugin name
+#: src/Kernel/Health/SiteHealth.php:71
+#, php-format
+msgid "%s reported errors in the last 24 hours"
+msgstr ""
+
+#. translators: %s: plugin name
+#: src/Kernel/Health/SiteHealth.php:73
+#, php-format
+msgid "%s reported warnings in the last 24 hours"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:76
+msgid "The plugin keeps its own log of errors and warnings."
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:79
+msgid "Safe mode is on: storefront features are off until the cause is fixed and safe mode is turned off on the diagnostics screen."
+msgstr ""
+
+#. translators: %s: error message
+#: src/Kernel/Health/SiteHealth.php:85
+#, php-format
+msgid "Latest: %s"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:127
+msgid "Version"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:130
+msgid "On"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:134
+msgid "Log location"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:135
+msgid "WooCommerce logs"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:139
+msgid "Errors in the last 24 hours"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:143
+msgid "Latest warning or error"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:144
+msgid "None"
+msgstr ""
+
+#. translators: %d: number of days.
+#: src/Kernel/Privacy.php:46
+#, php-format
+msgid "The plugin keeps a technical log of errors and warnings so the store staff can fix problems. The log holds order and payment IDs, statuses and error codes. It does not hold names, email addresses, phone numbers, postal addresses, card numbers or API keys. Log entries are deleted after %d day."
+msgid_plural "The plugin keeps a technical log of errors and warnings so the store staff can fix problems. The log holds order and payment IDs, statuses and error codes. It does not hold names, email addresses, phone numbers, postal addresses, card numbers or API keys. Log entries are deleted after %d days."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: list of user roles.
+#: src/Kernel/Privacy.php:61
+#, php-format
+msgid "Only users with these roles can read the logs: %s."
+msgstr ""
+
+#: src/Marketplace/Dokan.php:66
+#: src/Marketplace/Dokan.php:139
+msgid "Manufacturer, warnings and documents the EU General Product Safety Regulation asks for."
+msgstr ""
+
+#: src/Marketplace/Dokan.php:307
+#: src/Marketplace/SellerPage.php:164
+msgid "All checked products have the safety data GPSR asks for."
+msgstr ""
+
+#. translators: %d: number of products with missing safety data.
+#: src/Marketplace/Dokan.php:309
+#: src/Marketplace/SellerPage.php:169
+#, php-format
+msgid "%d product misses safety data."
+msgid_plural "%d products miss safety data."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Marketplace/Dokan.php:312
+msgid "Open product safety"
+msgstr ""
+
+#: src/Marketplace/SellerForm.php:107
+msgid "Fields left empty take the value of your store defaults, the brand, the category or the shop. The check helps find missing data and is not legal advice."
+msgstr ""
+
+#: src/Marketplace/SellerPage.php:80
+msgid "Store defaults saved."
+msgstr ""
+
+#: src/Marketplace/SellerPage.php:200
+msgid "Your products take these values when their own fields are empty. A brand chosen for a product comes first, the category and the shop defaults after them."
+msgstr ""
+
+#: src/Marketplace/SellerPage.php:205
+msgid "Save defaults"
+msgstr ""
+
+#: src/Marketplace/SellerPage.php:218
+msgid "Manufacturers, responsible persons and importers of your products. You can pick your own contacts and the contacts the shop shares with sellers."
+msgstr ""
+
+#: src/Marketplace/SellerPage.php:236
+msgid "Shared by the shop"
+msgstr ""
+
+#: src/Marketplace/SellerPage.php:276
+msgid "Back to product safety"
+msgstr ""
+
+#: src/Migration/Sources/Euverify.php:85
+msgid "Document labels such as \"Declaration of Conformity\": here a document shows its title from the media library."
+msgstr ""
+
+#: src/Migration/Sources/Euverify.php:86
+msgid "The second phone number when both are filled in."
+msgstr ""
+
+#: src/Migration/Sources/Germanized.php:120
+msgid "GTIN and MPN of Germanized: WooCommerce has its own fields for them, which this plugin reads."
+msgstr ""
+
+#: src/Migration/Sources/Germanized.php:121
+#: src/Migration/Sources/GermanMarket.php:83
+msgid "Fields of the warranty label (GARAN)."
+msgstr ""
+
+#: src/Migration/Sources/GermanMarket.php:82
+msgid "The setting that hides the store defaults on single products: here a product without its own value always shows the store default."
+msgstr ""
+
+#: src/Migration/Sources/WpDesk.php:73
+msgid "Trademark and certificates: there are no such fields here. Add them to the warnings or as documents if they matter."
+msgstr ""
+
+#: src/Migration/Sources/WpDesk.php:74
+msgid "Show or hide switches of single fields: here every value that is filled in is shown."
+msgstr ""
+
+#. translators: 1: site name, 2: number of products.
+#: src/Notifications/GapNotice.php:122
+#, php-format
+msgid "[%1$s] Product safety: %2$d product with new gaps"
+msgid_plural "[%1$s] Product safety: %2$d products with new gaps"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of products not listed.
+#: src/Notifications/GapNotice.php:143
+#, php-format
+msgid "and %d more product"
+msgid_plural "and %d more products"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of products.
+#: src/Notifications/GapNotice.php:149
+#, php-format
+msgid "The scheduled product safety check found new gaps in %d product:"
+msgid_plural "The scheduled product safety check found new gaps in %d products:"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: products with gaps, 2: products in the catalogue.
+#: src/Notifications/GapNotice.php:155
+#, php-format
+msgid "Products with gaps in total: %1$d of %2$d."
+msgstr ""
+
+#. translators: %s: link to the list of products with gaps.
+#: src/Notifications/GapNotice.php:160
+#, php-format
+msgid "All products with gaps: %s"
+msgstr ""
+
+#. translators: 1: plugin name, 2: link to the settings.
+#: src/Notifications/GapNotice.php:162
+#, php-format
+msgid "Sent by %1$s. Change the schedule or the recipients: %2$s"
+msgstr ""
+
+#: src/Reports/CsvReport.php:44
+msgid "Product ID"
+msgstr ""
+
+#: src/Reports/CsvReport.php:45
+msgid "Parent ID"
+msgstr ""
+
+#. translators: %s: role, for example Manufacturer.
+#: src/Reports/CsvReport.php:58
+#, php-format
+msgid "%s: name"
+msgstr ""
+
+#. translators: %s: role, for example Manufacturer.
+#: src/Reports/CsvReport.php:60
+#, php-format
+msgid "%s: postal address"
+msgstr ""
+
+#. translators: %s: role, for example Manufacturer.
+#: src/Reports/CsvReport.php:62
+#, php-format
+msgid "%s: email"
+msgstr ""
+
+#. translators: %s: role, for example Manufacturer.
+#: src/Reports/CsvReport.php:64
+#, php-format
+msgid "%s: contact form"
+msgstr ""
+
+#. translators: %s: role, for example Manufacturer.
+#: src/Reports/CsvReport.php:66
+#, php-format
+msgid "%s: phone"
+msgstr ""
+
+#: src/Reports/CsvReport.php:72
+msgid "Warnings not needed"
+msgstr ""
+
+#: src/Reports/PrintReport.php:57
+msgid "Product safety report (GPSR)"
+msgstr ""
+
+#: src/Reports/PrintReport.php:70
+msgid "Back to the overview"
+msgstr ""
+
+#: src/Reports/PrintReport.php:77
+msgid "Shop"
+msgstr ""
+
+#: src/Reports/PrintReport.php:83
+msgid "Created"
+msgstr ""
+
+#. translators: 1: offers in the report, 2: complete, 3: incomplete, 4: outside GPSR.
+#: src/Reports/PrintReport.php:90
+#, php-format
+msgid "%1$d offers: %2$d complete, %3$d incomplete, %4$d outside GPSR"
+msgstr ""
+
+#: src/Reports/PrintReport.php:98
+msgid "only offers with gaps"
+msgstr ""
+
+#: src/Reports/PrintReport.php:101
+msgid "Legal basis"
+msgstr ""
+
+#: src/Reports/PrintReport.php:102
+msgid "Article 19 of Regulation (EU) 2023/988 on general product safety"
+msgstr ""
+
+#: src/Reports/PrintReport.php:108
+msgid "Economic operators"
+msgstr ""
+
+#: src/Reports/PrintReport.php:136
+msgid "Offers"
+msgstr ""
+
+#: src/Reports/PrintReport.php:138
+msgid "No products in this report."
+msgstr ""
+
+#: src/Reports/PrintReport.php:144
+msgid "Identification"
+msgstr ""
+
+#: src/Reports/PrintReport.php:146
+msgid "Responsible person or importer"
+msgstr ""
+
+#: src/Reports/PrintReport.php:148
+msgctxt "report column: result of the Article 19 check"
+msgid "Check"
+msgstr ""
+
+#: src/Reports/PrintReport.php:165
+msgid "Not needed"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: src/Reports/PrintReport.php:187
+#, php-format
+msgid "Created with %s from the data shown on the product pages."
+msgstr ""
+
+#: src/Reports/PrintReport.php:205
+msgid "Model"
+msgstr ""
+
+#: src/Reports/ReportData.php:130
+msgid "Incomplete"
+msgstr ""
+
+#: src/Requirements.php:78
+msgid "Plugin cannot be activated"
+msgstr ""
+
+#. translators: 1: plugin name, 2: comma separated list of requirements
+#: src/Requirements.php:104
+#, php-format
+msgid "%1$s is not running. It needs %2$s."
+msgstr ""
+
+#: src/Services.php:44
+msgid "If a product you bought turns out to be dangerous and is recalled, we use the name, email address and order details you gave us to tell you about the recall and what to do. We are required to do so by Article 35(1) of Regulation (EU) 2023/988 on general product safety, and we use these data for nothing else. A note in your order records when the notice was sent."
+msgstr ""
+
+#: templates/product-safety.php:45
+msgid "Contact form"
+msgstr ""
+
+#: templates/product-safety.php:97
+msgid "Guarantee and repair"
+msgstr ""
+
+#: templates/product-safety.php:102
+msgid "What this guarantee covers"
+msgstr ""
+
+#: templates/recall-notice.php:46
+msgid "Where to find the number"
+msgstr ""
+
+#: templates/recall-notice.php:60
+msgid "Why is this product dangerous?"
+msgstr ""
+
+#: templates/recall-notice.php:63
+msgid "What to do"
+msgstr ""
+
+#: templates/recall-notice.php:67
+msgid "Remedies for consumers"
+msgstr ""
+
+#: templates/recall-notice.php:89
+msgid "This recall follows a decision of the market surveillance authority."
+msgstr ""
+
+#: assets/dist/block.js:1
+#: assets/src/block.js:35
+msgid "Display"
+msgstr ""
+
+#: assets/dist/block.js:1
+#: assets/src/block.js:37
+msgid "Show the heading"
+msgstr ""
+
+#: assets/dist/block.js:1
+#: assets/src/block.js:57
+msgid "The product page shows the data of its product here."
+msgstr ""
+
+#: assets/dist/block.js:1
+#: assets/src/block.js:18
+msgid "Type or model, GTIN"
+msgstr ""
+
+#: blocks/product-safety/block.json
+msgctxt "block title"
+msgid "Product safety (GPSR)"
+msgstr ""
+
+#: blocks/product-safety/block.json
+msgctxt "block description"
+msgid "Manufacturer, EU responsible person, identifiers and safety warnings of the product, as Article 19 of the GPSR asks."
+msgstr ""
+
+#: blocks/product-safety/block.json
+msgctxt "block keyword"
+msgid "GPSR"
+msgstr ""
+
+#: blocks/product-safety/block.json
+msgctxt "block keyword"
+msgid "safety"
+msgstr ""
+
+#: blocks/product-safety/block.json
+msgctxt "block keyword"
+msgid "manufacturer"
+msgstr ""
+
+#: blocks/product-safety/block.json
+msgctxt "block keyword"
+msgid "warnings"
+msgstr ""

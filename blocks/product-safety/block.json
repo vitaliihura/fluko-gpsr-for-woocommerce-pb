@@ -1,0 +1,31 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "fluko-gpsr/product-safety",
+	"title": "Product safety (GPSR)",
+	"category": "woocommerce",
+	"description": "Manufacturer, EU responsible person, identifiers and safety warnings of the product, as Article 19 of the GPSR asks.",
+	"keywords": [ "GPSR", "safety", "manufacturer", "warnings" ],
+	"textdomain": "fluko-gpsr-for-woocommerce",
+	"usesContext": [ "postId", "postType" ],
+	"attributes": {
+		"auto": {
+			"type": "boolean",
+			"default": false
+		},
+		"showTitle": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"supports": {
+		"html": false,
+		"multiple": false,
+		"align": [ "wide", "full" ],
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"editorScript": "fluko-gpsr-block-editor"
+}

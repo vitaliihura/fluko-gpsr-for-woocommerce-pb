@@ -1,0 +1,282 @@
+// Product safety block. Two looks share the layout: the theme look leaves
+// fonts and colours to the store, the Fluko look adds a card and its own
+// colours. Rules sit in :where() where they can, so any theme rule wins
+// without !important; the none look gets no rules at all.
+@use "styles/tokens";
+
+.fluko-gpsr:where(:not([data-fluko-style="none"])) {
+    clear: both;
+    display: grid;
+    gap: 1.25em;
+    margin: 0 0 2em;
+    line-height: 1.5;
+}
+
+.fluko-gpsr:where(:not([data-fluko-style="none"])) :where(.fluko-gpsr__title) {
+    margin: 0;
+}
+
+// Headings of the parts read as labels, not as page headings.
+.fluko-gpsr:where(:not([data-fluko-style="none"])) :where(.fluko-gpsr__label) {
+    margin: 0 0 0.35em;
+    font-size: 0.875em;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+.fluko-gpsr:where(:not([data-fluko-style="none"]))
+    :where(.fluko-gpsr__parties) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14em), 1fr));
+    gap: 1.25em 2em;
+}
+
+.fluko-gpsr:where(:not([data-fluko-style="none"]))
+    :where(.fluko-gpsr__address) {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    font-style: normal;
+    overflow-wrap: anywhere;
+}
+
+.fluko-gpsr:where(:not([data-fluko-style="none"])) :where(.fluko-gpsr__name) {
+    font-weight: 600;
+}
+
+.fluko-gpsr:where(:not([data-fluko-style="none"])) :where(.fluko-gpsr__ids) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25em 2em;
+    margin: 0;
+}
+
+.fluko-gpsr:where(:not([data-fluko-style="none"])) :where(.fluko-gpsr__id) {
+    display: flex;
+    gap: 0.4em;
+}
+
+.fluko-gpsr:where(:not([data-fluko-style="none"])) :where(.fluko-gpsr__id dt) {
+    font-weight: 600;
+}
+
+.fluko-gpsr:where(:not([data-fluko-style="none"]))
+    :where(.fluko-gpsr__id dt)::after {
+    content: ":";
+}
+
+.fluko-gpsr:where(:not([data-fluko-style="none"])) :where(.fluko-gpsr__id dd) {
+    margin: 0;
+}
+
+.fluko-gpsr:where(:not([data-fluko-style="none"]))
+    :where(.fluko-gpsr__pictograms) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em;
+    margin: 0 0 0.75em;
+    padding: 0;
+    list-style: none;
+}
+
+.fluko-gpsr:where(:not([data-fluko-style="none"]))
+    :where(.fluko-gpsr__pictograms li) {
+    margin: 0;
+}
+
+.fluko-gpsr:where(:not([data-fluko-style="none"]))
+    :where(.fluko-gpsr__pictograms img) {
+    display: block;
+    width: 4em;
+    height: 4em;
+}
+
+.fluko-gpsr:where(:not([data-fluko-style="none"]))
+    :where(.fluko-gpsr__text > :first-child) {
+    margin-top: 0;
+}
+
+.fluko-gpsr:where(:not([data-fluko-style="none"]))
+    :where(.fluko-gpsr__text > :last-child) {
+    margin-bottom: 0;
+}
+
+.fluko-gpsr:where(:not([data-fluko-style="none"]))
+    :where(.fluko-gpsr__documents ul) {
+    margin: 0;
+    padding-inline-start: 1.2em;
+}
+
+// Guarantee and repair: the durability guarantee reads first, as a line
+// with the length set apart, then the other facts.
+.fluko-gpsr:where(:not([data-fluko-style="none"]))
+    :where(.fluko-gpsr__guarantee) {
+    display: grid;
+    gap: 0.5em;
+}
+
+.fluko-gpsr:where(:not([data-fluko-style="none"]))
+    :where(.fluko-gpsr__guarantee .fluko-gpsr__label) {
+    margin-bottom: 0;
+}
+
+.fluko-gpsr:where(:not([data-fluko-style="none"]))
+    :where(.fluko-gpsr__durability) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25em 0.75em;
+    align-items: baseline;
+    margin: 0;
+}
+
+.fluko-gpsr:where(:not([data-fluko-style="none"])) :where(.fluko-gpsr__years) {
+    padding: 0.1em 0.6em;
+    border: 1px solid currentcolor;
+    border-radius: 999px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.fluko-gpsr:where(:not([data-fluko-style="none"]))
+    :where(.fluko-gpsr__battery > :first-child, .fluko-gpsr__notice) {
+    margin: 0;
+}
+
+.fluko-gpsr:where(:not([data-fluko-style="none"])) :where(.fluko-gpsr__notice) {
+    font-size: 0.875em;
+}
+
+// Theme look: a thin rule above the block separates it from the summary
+// in the colour of the text.
+.fluko-gpsr:where([data-fluko-style="theme"]) {
+    padding-top: 1.25em;
+    border-top: 1px solid color-mix(in srgb, currentcolor 20%, transparent);
+}
+
+// Fluko look.
+.fluko-gpsr:where([data-fluko-style="brand"]) {
+    padding: 22px 24px;
+    border: 1px solid var(--fluko-brand-line);
+    border-radius: var(--fluko-brand-radius-field);
+    background: var(--fluko-brand-paper-soft);
+    color: var(--fluko-brand-ink);
+    font-size: 15px;
+}
+
+.fluko-gpsr:where([data-fluko-style="brand"]) :where(.fluko-gpsr__title) {
+    color: var(--fluko-brand-ink);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.fluko-gpsr:where([data-fluko-style="brand"]) :where(.fluko-gpsr__label) {
+    color: var(--fluko-brand-mute);
+    font-size: 12px;
+}
+
+.fluko-gpsr:where([data-fluko-style="brand"]) :where(a) {
+    color: var(--fluko-brand-orange-ink);
+}
+
+// The editor placeholder of the block.
+:where(.fluko-gpsr-block-placeholder) {
+    padding: 1em 1.25em;
+    border: 1px dashed currentcolor;
+    opacity: 0.8;
+}
+
+// Recall notice. It must stand out on any theme, so it keeps a red frame and
+// heading of its own; the text takes the theme's font and colour.
+.fluko-gpsr-recall:where(:not(.fluko-gpsr-recall--email)) {
+    clear: both;
+    margin: 0 0 2em;
+    border: 3px solid #c8102e;
+    line-height: 1.5;
+}
+
+.fluko-gpsr-recall :where(.fluko-gpsr-recall__head) {
+    padding: 0.75em 1.25em;
+    background: #c8102e;
+    color: #fff;
+}
+
+.fluko-gpsr-recall :where(.fluko-gpsr-recall__headline) {
+    margin: 0;
+    font-size: 1.25em;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.fluko-gpsr-recall :where(.fluko-gpsr-recall__date) {
+    margin: 0.25em 0 0;
+    font-size: 0.875em;
+}
+
+.fluko-gpsr-recall :where(.fluko-gpsr-recall__body) {
+    padding: 1em 1.25em;
+}
+
+.fluko-gpsr-recall :where(.fluko-gpsr-recall__lead) {
+    margin: 0 0 0.75em;
+    font-size: 1.125em;
+    font-weight: 700;
+}
+
+.fluko-gpsr-recall :where(.fluko-gpsr-recall__image) {
+    display: block;
+    max-width: 10em;
+    height: auto;
+    margin: 0 0 0.75em;
+}
+
+.fluko-gpsr-recall :where(.fluko-gpsr-recall__facts) {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.35em 1.25em;
+    margin: 0 0 1em;
+}
+
+.fluko-gpsr-recall :where(.fluko-gpsr-recall__facts dt) {
+    font-weight: 600;
+}
+
+.fluko-gpsr-recall :where(.fluko-gpsr-recall__facts dd) {
+    margin: 0;
+}
+
+.fluko-gpsr-recall :where(.fluko-gpsr-recall__title) {
+    margin: 1.25em 0 0.35em;
+    font-size: 0.875em;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+}
+
+.fluko-gpsr-recall :where(.fluko-gpsr-recall__body p) {
+    margin: 0 0 0.5em;
+}
+
+.fluko-gpsr-recall :where(.fluko-gpsr-recall__stop strong) {
+    font-weight: 700;
+}
+
+.fluko-gpsr-recall :where(.fluko-gpsr-recall__share) {
+    padding: 0.75em 1.25em;
+    background: rgb(0 0 0 / 5%);
+    font-weight: 600;
+}
+
+@media (width <= 480px) {
+    .fluko-gpsr-recall :where(.fluko-gpsr-recall__facts) {
+        grid-template-columns: 1fr;
+        gap: 0.1em;
+    }
+
+    .fluko-gpsr-recall :where(.fluko-gpsr-recall__facts dd) {
+        margin-bottom: 0.5em;
+    }
+}

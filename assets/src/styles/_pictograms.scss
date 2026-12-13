@@ -1,0 +1,110 @@
+// Hazard pictograms: a grid of tiles in the look of core cards. The
+// symbol leads, the checkbox sits in the corner, a ticked tile takes the
+// admin colour scheme. Nine tiles fit one row on a wide screen.
+.fluko-gpsr-pictograms {
+    --fluko-gpsr-accent: var(--wp-admin-theme-color, #2271b1);
+
+    display: grid;
+    // No max-width: the grid would count its columns from it and refuse to
+    // shrink in narrow forms. Spare columns on wide screens stay empty.
+    grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+    gap: 8px;
+    margin: 2px 0 8px;
+}
+
+// Two classes and the element: core .form-field label sets display: block.
+.fluko-gpsr-pictograms label.fluko-gpsr-pictograms__item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    align-items: center;
+    min-width: 0;
+    padding: 14px 6px 10px;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    background: #fff;
+    color: #1d2327;
+    text-align: center;
+    cursor: pointer;
+    transition:
+        border-color 0.1s ease-in-out,
+        background-color 0.1s ease-in-out,
+        box-shadow 0.1s ease-in-out;
+    // Core floats every label in the product data panel into the label column.
+    float: none !important;
+    width: auto !important;
+    margin: 0 !important;
+    line-height: 1.3;
+
+    &:hover {
+        border-color: #8c8f94;
+    }
+
+    &:has(:checked) {
+        border-color: var(--fluko-gpsr-accent);
+        background: color-mix(in srgb, var(--fluko-gpsr-accent) 7%, #fff);
+        box-shadow: inset 0 0 0 1px var(--fluko-gpsr-accent);
+    }
+
+    &:has(:focus-visible) {
+        box-shadow:
+            0 0 0 2px #fff,
+            0 0 0 4px var(--fluko-gpsr-accent);
+    }
+}
+
+// Core styles every checkbox in these forms; only the place changes.
+.fluko-gpsr-pictograms .fluko-gpsr-pictograms__input {
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    margin: 0 !important;
+
+    &:focus {
+        box-shadow: none;
+    }
+}
+
+.rtl .fluko-gpsr-pictograms .fluko-gpsr-pictograms__input {
+    right: 6px;
+    left: auto;
+}
+
+.fluko-gpsr-pictograms__image {
+    display: block;
+    width: 44px;
+    height: 44px;
+    margin-bottom: 4px;
+}
+
+.fluko-gpsr-pictograms__code {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.fluko-gpsr-pictograms__label {
+    color: #50575e;
+    font-size: 12px;
+    overflow-wrap: break-word;
+    hyphens: auto;
+}
+
+.fluko-gpsr-pictograms__note {
+    display: none;
+}
+
+// An inherited pictogram applies while nothing of its own is ticked.
+.fluko-gpsr-pictograms:not(:has(:checked)) .is-inherited {
+    border-style: dashed;
+    border-color: #8c8f94;
+    background: #f6f7f7;
+
+    .fluko-gpsr-pictograms__note {
+        display: block;
+        margin-top: 2px;
+        color: #646970;
+        font-size: 11px;
+        font-style: italic;
+    }
+}

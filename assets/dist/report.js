@@ -1,0 +1,1 @@
+(()=>{"use strict";document.addEventListener("click",t=>{t.target.closest("[data-fluko-gpsr-print]")&&window.print()})})();

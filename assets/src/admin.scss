@@ -1,0 +1,69 @@
+// Styles of this plugin only. Shared Fluko components (hero, tabs, cards,
+// fields, checkboxes, buttons, tables) come from fluko-admin-ui.css, which
+// loads first as a dependency, see styles/_admin-ui.scss.
+
+.fluko-gpsr .fluko-admin__message ul {
+    margin: 6px 0 0 18px;
+    list-style: disc;
+}
+
+.fluko-gpsr-roles p {
+    margin: 0;
+}
+
+// Rules: ticked terms of a condition in a framed, scrolling list; children
+// indented under their parent.
+.fluko-gpsr-terms {
+    display: grid;
+    gap: 8px;
+    max-height: 14rem;
+    padding: 10px 12px;
+
+    .fluko-check {
+        padding-inline-start: calc(var(--fluko-gpsr-depth, 0) * 20px);
+    }
+
+    .fluko-check[hidden] {
+        display: none;
+    }
+}
+
+[data-fluko-gpsr-filter] {
+    max-width: 20rem;
+    margin-block-end: 8px;
+}
+
+// Recalls: the email preview keeps its own inline styles, so the frame only
+// limits its width; the product search fills the field.
+.fluko-gpsr-recall-preview {
+    max-width: 640px;
+    overflow-wrap: anywhere;
+}
+
+.fluko-gpsr .fluko-gpsr-recall__products + .select2-container {
+    width: 100% !important;
+}
+
+.fluko-gpsr-recall__issues {
+    margin: 0 0 12px;
+    padding: 8px 12px;
+    border-left: 4px solid #d63638;
+    background: #fcf0f1;
+}
+
+// Settings, product feeds: the feed plugins in one wrapping row.
+.fluko-gpsr-feeds {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    margin: 0 0 16px;
+    padding: 0;
+    list-style: none;
+
+    li {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin: 0;
+    }
+}
