@@ -32,7 +32,6 @@ final class SettingsPage implements RunsInSafeMode
         private readonly AdminUi $adminUi,
         private readonly SafeMode $safeMode,
         private readonly Diagnostics $diagnostics,
-        private readonly NoticesPanel $notices,
         private readonly DirectoryTab $directory,
         private readonly SettingsTab $settings,
         private readonly PartyRepository $parties,
@@ -64,7 +63,6 @@ final class SettingsPage implements RunsInSafeMode
 
         if (is_string($hook) && $hook !== '') {
             $this->hook = $hook;
-            add_action('load-' . $hook, [$this->notices, 'capture']);
         }
     }
 
@@ -151,6 +149,9 @@ final class SettingsPage implements RunsInSafeMode
                     <a class="fluko-btn fluko-btn--line" href="<?php echo esc_url(ProductList::url()); ?>"><?php esc_html_e('Products with gaps', 'fluko-gpsr-for-woocommerce'); ?></a>
                 </div>
             </div>
+            <?php // Core moves the notices of WordPress and other plugins right after this line.?>
+            <hr class="wp-header-end">
+
             <div class="fluko-admin__bar">
                 <nav class="fluko-admin__tabs" aria-label="<?php esc_attr_e('GPSR sections', 'fluko-gpsr-for-woocommerce'); ?>">
                     <?php foreach ($tabs as $id => $label) : ?>
@@ -158,10 +159,11 @@ final class SettingsPage implements RunsInSafeMode
                             <?php echo $id === $tab ? 'aria-current="page"' : ''; ?>><?php echo esc_html($label); ?></a>
                     <?php endforeach; ?>
                 </nav>
-                <?php $this->notices->renderToggle(); ?>
             </div>
-            <?php $this->notices->renderPanel(); ?>
             <?php Flash::render(); ?>
+            <?php if ($tab === 'diagnostics') : ?>
+                <?php $this->renderDiagnosticsSaved(); ?>
+            <?php endif; ?>
             <?php
             match ($tab) {
                 'directory' => $this->directory->render(),
@@ -175,5 +177,23 @@ final class SettingsPage implements RunsInSafeMode
         ?>
         </div>
         <?php
+    }
+
+    /**
+     * The diagnostics forms post to admin-post.php and come back with
+     * updated=1: debug logging, the digest, clearing the list or leaving
+     * safe mode.
+     */
+    private function renderDiagnosticsSaved(): void
+    {
+        // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read only flag set by the diagnostics redirect.
+        if (! isset($_GET['updated'])) {
+            return;
+        }
+
+        printf(
+            '<div class="fluko-admin__message fluko-admin__message--success" role="status"><p>%s</p></div>',
+            esc_html__('Saved.', 'fluko-gpsr-for-woocommerce'),
+        );
     }
 }

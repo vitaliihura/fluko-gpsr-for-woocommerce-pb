@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-13T19:47:40+00:00\n"
+"POT-Creation-Date: 2026-12-17T08:26:34+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: fluko-gpsr-for-woocommerce\n"
@@ -98,7 +98,7 @@ msgid "Inherited from %1$s: %2$s"
 msgstr ""
 
 #: src/Admin/DirectoryTab.php:91
-#: src/Admin/SettingsPage.php:111
+#: src/Admin/SettingsPage.php:109
 msgid "Directory"
 msgstr ""
 
@@ -1059,14 +1059,6 @@ msgid_plural "%s years"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Admin/NoticesPanel.php:80
-msgid "WordPress notices"
-msgstr ""
-
-#: src/Admin/NoticesPanel.php:97
-msgid "Messages from WordPress and other plugins. They are kept here so they do not cover the page."
-msgstr ""
-
 #: src/Admin/OverviewTab.php:58
 msgid "Start with the directory: add the manufacturers of your products, then pick them as store defaults, on brands, categories or in rules."
 msgstr ""
@@ -1184,7 +1176,7 @@ msgid "Seller"
 msgstr ""
 
 #: src/Admin/OverviewTab.php:227
-#: src/Admin/SettingsPage.php:151
+#: src/Admin/SettingsPage.php:149
 #: src/Marketplace/SellerPage.php:162
 msgid "Products with gaps"
 msgstr ""
@@ -1559,7 +1551,7 @@ msgid "Draft"
 msgstr ""
 
 #: src/Admin/RecallsTab.php:118
-#: src/Admin/SettingsPage.php:114
+#: src/Admin/SettingsPage.php:112
 msgid "Recalls"
 msgstr ""
 
@@ -1994,7 +1986,7 @@ msgid "Durability guarantee: %s"
 msgstr ""
 
 #: src/Admin/RulesTab.php:180
-#: src/Admin/SettingsPage.php:112
+#: src/Admin/SettingsPage.php:110
 msgid "Rules"
 msgstr ""
 
@@ -2184,64 +2176,68 @@ msgstr ""
 msgid "Rule deleted."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:57
-#: src/Admin/SettingsPage.php:133
+#: src/Admin/SettingsPage.php:56
+#: src/Admin/SettingsPage.php:131
 #: src/Admin/TermFields.php:50
 #: src/Admin/TermFields.php:75
 #: src/Infrastructure/WooCommerce/ProductCsv.php:151
 msgid "Product safety (GPSR)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:78
-#: src/Admin/SettingsPage.php:115
+#: src/Admin/SettingsPage.php:76
+#: src/Admin/SettingsPage.php:113
 msgid "Settings"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:106
+#: src/Admin/SettingsPage.php:104
 msgid "You are not allowed to open this page."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:110
+#: src/Admin/SettingsPage.php:108
 msgid "Overview"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:113
+#: src/Admin/SettingsPage.php:111
 msgid "Import"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:116
+#: src/Admin/SettingsPage.php:114
 msgid "Diagnostics"
 msgstr ""
 
 #. translators: %s: plugin version.
-#: src/Admin/SettingsPage.php:130
+#: src/Admin/SettingsPage.php:128
 #, php-format
 msgid "version %s"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:134
+#: src/Admin/SettingsPage.php:132
 msgid "Manufacturer, EU responsible person, identifiers and warnings on every product page, as Article 19 of Regulation (EU) 2023/988 asks."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:137
+#: src/Admin/SettingsPage.php:135
 #: src/Kernel/Health/SiteHealth.php:129
 msgid "Safe mode"
 msgstr ""
 
 #. translators: %d: number of directory contacts.
-#: src/Admin/SettingsPage.php:142
+#: src/Admin/SettingsPage.php:140
 #, php-format
 msgid "%d contact"
 msgid_plural "%d contacts"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Admin/SettingsPage.php:146
+#: src/Admin/SettingsPage.php:144
 msgid "Checking products in the background"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:155
+#: src/Admin/SettingsPage.php:156
 msgid "GPSR sections"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:196
+msgid "Saved."
 msgstr ""
 
 #: src/Admin/SettingsTab.php:43

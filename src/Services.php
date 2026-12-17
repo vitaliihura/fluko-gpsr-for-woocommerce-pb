@@ -84,7 +84,6 @@ final class Services
         $c->set(Admin\Choices::class, static fn(Container $c) => new Admin\Choices(
             $c->get(Infrastructure\Directory\PartyRepository::class),
         ));
-        $c->set(Admin\NoticesPanel::class, static fn() => new Admin\NoticesPanel());
         $c->set(Admin\DirectoryTab::class, static fn(Container $c) => new Admin\DirectoryTab(
             $c->get(PluginInfo::class),
             $c->get(Hooks::class),
@@ -101,7 +100,6 @@ final class Services
             $c->get(AdminUi::class),
             $c->get(SafeMode::class),
             $c->get(Diagnostics::class),
-            $c->get(Admin\NoticesPanel::class),
             $c->get(Admin\DirectoryTab::class),
             $c->get(Admin\SettingsTab::class),
             $c->get(Infrastructure\Directory\PartyRepository::class),

@@ -7,23 +7,6 @@ import './admin.scss';
 const i18n = window.flukoGpsrAdmin || {};
 
 document.addEventListener('click', (event) => {
-    const toggle = event.target.closest('.fluko-admin__notices-toggle');
-
-    if (toggle) {
-        const open = toggle.getAttribute('aria-expanded') !== 'true';
-        const panel = document.getElementById(
-            toggle.getAttribute('aria-controls')
-        );
-
-        toggle.setAttribute('aria-expanded', String(open));
-
-        if (panel) {
-            panel.hidden = !open;
-        }
-
-        return;
-    }
-
     const confirmed = event.target.closest('[data-fluko-confirm]');
 
     // A button names its own question; the contact trash text is the default.
