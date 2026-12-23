@@ -99,8 +99,10 @@ final class GapNotice
         $fixed = $wpdb->get_col($wpdb->prepare("SELECT post_id FROM {$wpdb->postmeta} WHERE meta_key = %s", self::REPORTED_META));
 
         foreach (is_array($fixed) ? $fixed : [] as $id) {
-            if (! isset($current[(int) $id])) {
-                delete_post_meta((int) $id, self::REPORTED_META);
+            $id = (int) $id;
+
+            if ($id > 0 && ! isset($current[$id])) {
+                delete_post_meta($id, self::REPORTED_META);
             }
         }
 

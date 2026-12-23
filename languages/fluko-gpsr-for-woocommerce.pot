@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-17T08:26:34+00:00\n"
+"POT-Creation-Date: 2026-12-23T12:59:42+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: fluko-gpsr-for-woocommerce\n"
@@ -443,7 +443,6 @@ msgstr ""
 #: src/Reports/CsvReport.php:71
 #: templates/product-safety.php:69
 #: assets/dist/block.js:1
-#: assets/src/block.js:19
 msgid "Warnings and safety information"
 msgstr ""
 
@@ -712,7 +711,6 @@ msgstr ""
 #: src/Infrastructure/Feeds/FeedValues.php:190
 #: src/Reports/PrintReport.php:145
 #: assets/dist/block.js:1
-#: assets/src/block.js:16
 msgid "Manufacturer"
 msgstr ""
 
@@ -724,7 +722,6 @@ msgstr ""
 #: src/Admin/TermFields.php:146
 #: src/Infrastructure/Feeds/FeedValues.php:191
 #: assets/dist/block.js:1
-#: assets/src/block.js:17
 msgid "EU responsible person"
 msgstr ""
 
@@ -1349,7 +1346,6 @@ msgstr ""
 #: src/Marketplace/WcVendors.php:99
 #: src/Marketplace/WcVendors.php:118
 #: assets/dist/block.js:1
-#: assets/src/block.js:51
 msgid "Product safety"
 msgstr ""
 
@@ -3194,7 +3190,7 @@ msgid "Show or hide switches of single fields: here every value that is filled i
 msgstr ""
 
 #. translators: 1: site name, 2: number of products.
-#: src/Notifications/GapNotice.php:122
+#: src/Notifications/GapNotice.php:124
 #, php-format
 msgid "[%1$s] Product safety: %2$d product with new gaps"
 msgid_plural "[%1$s] Product safety: %2$d products with new gaps"
@@ -3202,7 +3198,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of products not listed.
-#: src/Notifications/GapNotice.php:143
+#: src/Notifications/GapNotice.php:145
 #, php-format
 msgid "and %d more product"
 msgid_plural "and %d more products"
@@ -3210,7 +3206,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of products.
-#: src/Notifications/GapNotice.php:149
+#: src/Notifications/GapNotice.php:151
 #, php-format
 msgid "The scheduled product safety check found new gaps in %d product:"
 msgid_plural "The scheduled product safety check found new gaps in %d products:"
@@ -3218,19 +3214,19 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: 1: products with gaps, 2: products in the catalogue.
-#: src/Notifications/GapNotice.php:155
+#: src/Notifications/GapNotice.php:157
 #, php-format
 msgid "Products with gaps in total: %1$d of %2$d."
 msgstr ""
 
 #. translators: %s: link to the list of products with gaps.
-#: src/Notifications/GapNotice.php:160
+#: src/Notifications/GapNotice.php:162
 #, php-format
 msgid "All products with gaps: %s"
 msgstr ""
 
 #. translators: 1: plugin name, 2: link to the settings.
-#: src/Notifications/GapNotice.php:162
+#: src/Notifications/GapNotice.php:164
 #, php-format
 msgid "Sent by %1$s. Change the schedule or the recipients: %2$s"
 msgstr ""
@@ -3401,22 +3397,18 @@ msgid "This recall follows a decision of the market surveillance authority."
 msgstr ""
 
 #: assets/dist/block.js:1
-#: assets/src/block.js:35
 msgid "Display"
 msgstr ""
 
 #: assets/dist/block.js:1
-#: assets/src/block.js:37
 msgid "Show the heading"
 msgstr ""
 
 #: assets/dist/block.js:1
-#: assets/src/block.js:57
 msgid "The product page shows the data of its product here."
 msgstr ""
 
 #: assets/dist/block.js:1
-#: assets/src/block.js:18
 msgid "Type or model, GTIN"
 msgstr ""
 

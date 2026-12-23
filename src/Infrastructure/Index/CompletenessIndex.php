@@ -81,6 +81,11 @@ final class CompletenessIndex
 
     private function write(int $postId, Assessment $assessment): void
     {
+        // WordPress keeps no meta for id 0 and ignores such calls anyway.
+        if ($postId < 1) {
+            return;
+        }
+
         update_post_meta($postId, self::STATUS_META, $assessment->status->value);
 
         if ($assessment->gaps === []) {

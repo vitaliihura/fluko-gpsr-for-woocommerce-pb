@@ -144,6 +144,11 @@ final class FeedSync implements Module
      */
     private function store(int $productId, ?array $values): void
     {
+        // WordPress keeps no meta for id 0 and ignores such calls anyway.
+        if ($productId < 1) {
+            return;
+        }
+
         foreach (FeedValues::KEYS as $key) {
             $value = $values[$key] ?? '';
 

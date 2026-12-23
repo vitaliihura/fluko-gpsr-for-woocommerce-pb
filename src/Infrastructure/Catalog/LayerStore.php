@@ -52,6 +52,11 @@ final class LayerStore
      */
     public function saveUser(int $userId, array $values): void
     {
+        // WordPress keeps no meta for id 0 and ignores such calls anyway.
+        if ($userId < 1) {
+            return;
+        }
+
         $this->write($values, static function (string $key, ?string $value) use ($userId): void {
             $value === null ? delete_user_meta($userId, $key) : update_user_meta($userId, $key, wp_slash($value));
         });
@@ -69,6 +74,11 @@ final class LayerStore
      */
     public function savePost(int $postId, array $values): void
     {
+        // WordPress keeps no meta for id 0 and ignores such calls anyway.
+        if ($postId < 1) {
+            return;
+        }
+
         $this->write($values, static function (string $key, ?string $value) use ($postId): void {
             $value === null ? delete_post_meta($postId, $key) : update_post_meta($postId, $key, wp_slash($value));
         });
@@ -79,6 +89,11 @@ final class LayerStore
      */
     public function saveTerm(int $termId, array $values): void
     {
+        // WordPress keeps no meta for id 0 and ignores such calls anyway.
+        if ($termId < 1) {
+            return;
+        }
+
         $this->write($values, static function (string $key, ?string $value) use ($termId): void {
             $value === null ? delete_term_meta($termId, $key) : update_term_meta($termId, $key, wp_slash($value));
         });

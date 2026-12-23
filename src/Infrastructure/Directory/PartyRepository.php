@@ -108,6 +108,11 @@ final class PartyRepository implements PartyDirectory
 
     public function setShared(int $partyId, bool $shared): void
     {
+        // WordPress keeps no meta for id 0 and ignores such calls anyway.
+        if ($partyId < 1) {
+            return;
+        }
+
         $shared ? update_post_meta($partyId, self::SHARED_META, 'yes') : delete_post_meta($partyId, self::SHARED_META);
     }
 
